@@ -1,0 +1,169 @@
+{
+  "task": "resource",
+  "stage": "tests",
+  "solver": "4.16.0.0",
+  "library": "/opt/homebrew/lib/libz3.dylib",
+  "precondition": {
+    "status": "sat",
+    "seconds": 0.001221,
+    "inputs": {
+      "capacity": 0,
+      "used": 0,
+      "request": 0
+    }
+  },
+  "initial_tests": {
+    "count": 9,
+    "buggy_passed": 8,
+    "buggy_failed": 1,
+    "cases": [
+      {
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          true,
+          0
+        ],
+        "buggy_output": [
+          true,
+          0
+        ],
+        "buggy_passed": true
+      },
+      {
+        "inputs": [
+          5,
+          5,
+          0
+        ],
+        "expected": [
+          true,
+          5
+        ],
+        "buggy_output": [
+          true,
+          5
+        ],
+        "buggy_passed": true
+      },
+      {
+        "inputs": [
+          100000,
+          2,
+          2
+        ],
+        "expected": [
+          true,
+          4
+        ],
+        "buggy_output": [
+          true,
+          4
+        ],
+        "buggy_passed": true
+      },
+      {
+        "inputs": [
+          10,
+          0,
+          4
+        ],
+        "expected": [
+          true,
+          4
+        ],
+        "buggy_output": [
+          true,
+          4
+        ],
+        "buggy_passed": true
+      },
+      {
+        "inputs": [
+          10,
+          2,
+          8
+        ],
+        "expected": [
+          true,
+          10
+        ],
+        "buggy_output": [
+          true,
+          10
+        ],
+        "buggy_passed": true
+      },
+      {
+        "inputs": [
+          7,
+          0,
+          7
+        ],
+        "expected": [
+          true,
+          7
+        ],
+        "buggy_output": [
+          true,
+          7
+        ],
+        "buggy_passed": true
+      },
+      {
+        "inputs": [
+          0,
+          0,
+          2
+        ],
+        "expected": [
+          false,
+          0
+        ],
+        "buggy_output": [
+          false,
+          0
+        ],
+        "buggy_passed": true
+      },
+      {
+        "inputs": [
+          3,
+          2,
+          10
+        ],
+        "expected": [
+          false,
+          2
+        ],
+        "buggy_output": [
+          false,
+          2
+        ],
+        "buggy_passed": true
+      },
+      {
+        "inputs": [
+          10,
+          6,
+          5
+        ],
+        "expected": [
+          false,
+          6
+        ],
+        "buggy_output": [
+          true,
+          11
+        ],
+        "buggy_passed": false
+      }
+    ]
+  },
+  "precondition_sha256": "fb7af6db5deb5ff8eadf44e8df611c065dbbbf7d027afe51b26d188022eeacd9",
+  "specification_sha256": "c860745644d47fd8605bbea778da80c89621dd09b1a71b47ade803d965b317a8",
+  "scope": "Initial tests only; no symbolic program verification yet."
+}

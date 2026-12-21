@@ -1,0 +1,36 @@
+{
+  "feat_0.05_seed0": {
+    "converged": true,
+    "iters": 160847,
+    "seconds": 0.5116113340045558,
+    "loss": 0.07960249739531892,
+    "theta_norm": 64.93989037715382,
+    "errors_noisy": 4,
+    "errors_clean": 0
+  },
+  "feat_0.05_seed1": {
+    "converged": true,
+    "iters": 109116,
+    "seconds": 0.34583362500416115,
+    "loss": 0.09825279290540459,
+    "theta_norm": 53.99948184844708,
+    "errors_noisy": 7,
+    "errors_clean": 4
+  },
+  "schedule": {
+    "converged": true,
+    "iters": 27850565,
+    "seconds": 89.5289225420056,
+    "last_delta": 9.550499576785472e-16,
+    "loss": 0.5349783253925771,
+    "theta_norm": 1.5973536431279958,
+    "theta": [
+      -0.5725405603441602,
+      1.1918578054312365,
+      0.8962203633078821
+    ],
+    "errors": 27,
+    "accuracy": 0.73,
+    "grad_norm": 0.08047520916426021
+  }
+}

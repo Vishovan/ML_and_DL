@@ -1,0 +1,23 @@
+[
+  {
+    "pmcid": "PMC2876119",
+    "title": "Subtyping of Breast Cancer by Immunohistochemistry to Investigate a Relationship between Subtype and Short and Long Term Survival: A Collaborative Analysis of Data for 10,159 Cases from 12 Studies",
+    "semantic_left": "be detected by mammography (a breast X-ray) or by manual breast examination. Breast cancer is treated by surgical removal of the lump or, if the cancer has started to spread, by removal of the whole breast (mastectomy). Surgery is usually followed by radiotherapy or chemotherapy.",
+    "semantic_right": "These “adjuvant” therapies are designed to kill any remaining cancer cells but can make women very ill. Generally speaking, the outlook (prognosis) for women with breast cancer is good. In the United States, for example, nearly 90% of affected women are still alive five years aft",
+    "fixed_host": "...ed to spread, by removal of the whole breast (mastectomy). Surgery is usually followed by radiotherapy or chemotherapy. These “adjuvant” therapies are designed to kill any remaining cancer cells but can make women very ill. Generally speaking, the outlook (prognosis) for women with breast cancer is good. In the Unite..."
+  },
+  {
+    "pmcid": "PMC2876119",
+    "title": "Subtyping of Breast Cancer by Immunohistochemistry to Investigate a Relationship between Subtype and Short and Long Term Survival: A Collaborative Analysis of Data for 10,159 Cases from 12 Studies",
+    "semantic_left": "However, there are no established IHC markers for subdividing the luminal subtypes into the same categories. Recently, it has been suggested that the luminal B subtype is equivalent to those that express either HER2 or the proliferation marker KI67 [6].",
+    "semantic_right": "The nonluminal tumours are ER negative and PR negative and are generally subdivided into three groups. The nonluminal, HER2-positive tumours are the equivalent of the ERBB2-overexpressing tumours. Tumours that do not express ER, PR, or HER2—the triple negative phenotype (TNP) tum",
+    "fixed_host": "...gested that the luminal B subtype is equivalent to those that express either HER2 or the proliferation marker KI67 [6]. The nonluminal tumours are ER negative and PR negative and are generally subdivided into three groups. The nonluminal, HER2-positive tumours are the equivalent of the ERBB2-overexpressing tumo..."
+  },
+  {
+    "pmcid": "PMC2876119",
+    "title": "Subtyping of Breast Cancer by Immunohistochemistry to Investigate a Relationship between Subtype and Short and Long Term Survival: A Collaborative Analysis of Data for 10,159 Cases from 12 Studies",
+    "semantic_left": "However, they did not explicitly compare the CBP and 5NP subtypes.",
+    "semantic_right": "Previously published studies have either compared the five subtypes by using the luminal HER2-negative tumours as a reference category to compare with the other four subtypes [8],[10],[12],[13], or they have compared the subtypes by restricting the analysis to either luminal or n",
+    "fixed_host": "...tumours was similar to that of the TNP tumours [12]. However, they did not explicitly compare the CBP and 5NP subtypes. Previously published studies have either compared the five subtypes by using the luminal HER2-negative tumours as a reference category to compare with the other four subtypes [8],[10],[12],[13], or th..."
+  }
+]

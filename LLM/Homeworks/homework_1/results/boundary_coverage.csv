@@ -1,0 +1,4 @@
+span_tokens,n_boundaries,contained_no_overlap,contained_overlap
+20,4861,0.09,1.0
+40,4861,0.014,1.0
+80,4861,0.004,1.0

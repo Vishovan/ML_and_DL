@@ -1,0 +1,9 @@
+torch
+sentence-transformers
+transformers
+chromadb
+rank-bm25
+pandas
+numpy
+matplotlib
+jupyter

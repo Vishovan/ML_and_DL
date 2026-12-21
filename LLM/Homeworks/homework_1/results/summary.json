@@ -1,0 +1,22 @@
+{
+  "n_docs": 22,
+  "n_words": 213729,
+  "n_bpe_tokens": 975104,
+  "tokenizer": "gpt2",
+  "model": "intfloat/multilingual-e5-small",
+  "chunk_size": 200,
+  "overlap": 40,
+  "memory": {
+    "chars_no_overlap": 1558073,
+    "chars_overlap": 1945725,
+    "extra_chars": 387652,
+    "extra_chunks": 1218
+  },
+  "h4_normalization": {
+    "bpe_changed_fraction": 0.0,
+    "wordpiece_changed_fraction": 0.767,
+    "mean_cosine_bpe_vs_original": 1.0,
+    "mean_cosine_wordpiece_vs_original": 0.9963
+  },
+  "similarity_plot_doc": "PMC12905746"
+}

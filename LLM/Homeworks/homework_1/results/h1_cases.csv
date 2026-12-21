@@ -1,0 +1,11 @@
+id,question,hit5_plain,hit5_overlap,n_plain,n_overlap
+ki67_var,"In the Ki-67 reproducibility study, what problem is named for assessment of a mid-range labelling index?",0.0,0.0,0,1
+db06,"Which named trial excluded patients with HER2 IHC score 0, and which ongoing trial is mentioned in the same sentence?",0.0,0.0,0,1
+cep17,What chromosome 17 finding is said to mislead HER2 FISH results?,0.0,1.0,0,1
+fish_2013,"Which two HER2 methods were used together in the one-year series, and which guideline year is named with them?",0.0,1.0,0,1
+gco_2012,"In the 2012 global statistics cited by the triple-negative review, about how many women were diagnosed with breast cancer and how many died?",0.0,0.0,0,1
+va_dia,"How were the Ki-67 slides read in the visual-versus-digital study, and in what cell increments?",0.0,0.0,0,1
+ki67_1983,In which year was the mouse monoclonal Ki-67 antibody discovered?,0.0,1.0,0,1
+tma_4046,"How was survival after immunohistochemical subtype assignment checked, and how many breast cancers were in that independent series?",0.0,1.0,0,1
+pdl1_four,How many PD-L1 immunohistochemistry assay systems does the assay review compare at the start?,0.0,1.0,0,1
+plex_nine,How many protein markers can the multiplex stain place on one tissue section together with a nuclear counterstain?,0.0,1.0,0,1

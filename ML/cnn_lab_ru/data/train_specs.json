@@ -1,0 +1,3902 @@
+[
+  {
+    "family_id": "train_0000",
+    "noise_seed": 666291129,
+    "geometry": [
+      34,
+      33,
+      28,
+      2,
+      3,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0001",
+    "noise_seed": 1330455186,
+    "geometry": [
+      30,
+      31,
+      32,
+      3,
+      3,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0002",
+    "noise_seed": 158342932,
+    "geometry": [
+      34,
+      32,
+      26,
+      3,
+      3,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0003",
+    "noise_seed": 217100518,
+    "geometry": [
+      31,
+      32,
+      26,
+      3,
+      3,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0004",
+    "noise_seed": 2102683796,
+    "geometry": [
+      31,
+      31,
+      28,
+      2,
+      2,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0005",
+    "noise_seed": 1304315581,
+    "geometry": [
+      32,
+      29,
+      28,
+      2,
+      0,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0006",
+    "noise_seed": 531566555,
+    "geometry": [
+      34,
+      34,
+      32,
+      2,
+      2,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0007",
+    "noise_seed": 900664924,
+    "geometry": [
+      34,
+      31,
+      32,
+      2,
+      0,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0008",
+    "noise_seed": 1250643147,
+    "geometry": [
+      34,
+      29,
+      32,
+      2,
+      1,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0009",
+    "noise_seed": 386260556,
+    "geometry": [
+      32,
+      33,
+      32,
+      2,
+      2,
+      3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0010",
+    "noise_seed": 487570656,
+    "geometry": [
+      31,
+      30,
+      26,
+      2,
+      1,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0011",
+    "noise_seed": 597298074,
+    "geometry": [
+      29,
+      31,
+      26,
+      2,
+      0,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0012",
+    "noise_seed": 57725024,
+    "geometry": [
+      30,
+      31,
+      30,
+      3,
+      2,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0013",
+    "noise_seed": 1573493518,
+    "geometry": [
+      31,
+      31,
+      32,
+      2,
+      0,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0014",
+    "noise_seed": 911383988,
+    "geometry": [
+      34,
+      32,
+      26,
+      3,
+      3,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0015",
+    "noise_seed": 260050655,
+    "geometry": [
+      33,
+      29,
+      26,
+      2,
+      0,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0016",
+    "noise_seed": 1903209778,
+    "geometry": [
+      34,
+      30,
+      32,
+      2,
+      2,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0017",
+    "noise_seed": 492171663,
+    "geometry": [
+      30,
+      34,
+      30,
+      2,
+      1,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0018",
+    "noise_seed": 1889473469,
+    "geometry": [
+      31,
+      30,
+      30,
+      3,
+      1,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0019",
+    "noise_seed": 474339830,
+    "geometry": [
+      34,
+      34,
+      32,
+      3,
+      0,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0020",
+    "noise_seed": 721042201,
+    "geometry": [
+      31,
+      32,
+      30,
+      3,
+      2,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0021",
+    "noise_seed": 1376715196,
+    "geometry": [
+      34,
+      31,
+      30,
+      2,
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0022",
+    "noise_seed": 690539624,
+    "geometry": [
+      29,
+      30,
+      28,
+      2,
+      2,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0023",
+    "noise_seed": 1637571869,
+    "geometry": [
+      29,
+      34,
+      30,
+      3,
+      1,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0024",
+    "noise_seed": 1489119745,
+    "geometry": [
+      29,
+      33,
+      26,
+      3,
+      3,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0025",
+    "noise_seed": 1811277516,
+    "geometry": [
+      32,
+      32,
+      32,
+      2,
+      1,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0026",
+    "noise_seed": 1157048429,
+    "geometry": [
+      32,
+      34,
+      28,
+      3,
+      1,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0027",
+    "noise_seed": 1838894354,
+    "geometry": [
+      31,
+      30,
+      26,
+      2,
+      3,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0028",
+    "noise_seed": 641711589,
+    "geometry": [
+      33,
+      31,
+      30,
+      2,
+      1,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0029",
+    "noise_seed": 1409713915,
+    "geometry": [
+      29,
+      29,
+      30,
+      3,
+      0,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0030",
+    "noise_seed": 1062777843,
+    "geometry": [
+      34,
+      30,
+      28,
+      3,
+      1,
+      3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0031",
+    "noise_seed": 1146677730,
+    "geometry": [
+      30,
+      33,
+      28,
+      3,
+      1,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0032",
+    "noise_seed": 830131925,
+    "geometry": [
+      29,
+      33,
+      28,
+      3,
+      3,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0033",
+    "noise_seed": 512478141,
+    "geometry": [
+      31,
+      34,
+      28,
+      3,
+      0,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0034",
+    "noise_seed": 169657971,
+    "geometry": [
+      34,
+      29,
+      32,
+      2,
+      1,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0035",
+    "noise_seed": 455346032,
+    "geometry": [
+      30,
+      29,
+      32,
+      2,
+      2,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0036",
+    "noise_seed": 193805178,
+    "geometry": [
+      30,
+      30,
+      28,
+      2,
+      2,
+      4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0037",
+    "noise_seed": 1795049365,
+    "geometry": [
+      29,
+      33,
+      32,
+      3,
+      3,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0038",
+    "noise_seed": 1245272449,
+    "geometry": [
+      30,
+      34,
+      26,
+      2,
+      2,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0039",
+    "noise_seed": 181635787,
+    "geometry": [
+      31,
+      33,
+      26,
+      2,
+      1,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0040",
+    "noise_seed": 322683489,
+    "geometry": [
+      33,
+      32,
+      26,
+      2,
+      0,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0041",
+    "noise_seed": 1396932508,
+    "geometry": [
+      30,
+      33,
+      32,
+      2,
+      1,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0042",
+    "noise_seed": 804748762,
+    "geometry": [
+      31,
+      30,
+      26,
+      2,
+      2,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0043",
+    "noise_seed": 637271979,
+    "geometry": [
+      32,
+      29,
+      26,
+      2,
+      3,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0044",
+    "noise_seed": 1829025454,
+    "geometry": [
+      29,
+      30,
+      26,
+      3,
+      1,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0045",
+    "noise_seed": 1838873500,
+    "geometry": [
+      30,
+      30,
+      32,
+      3,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0046",
+    "noise_seed": 1974339465,
+    "geometry": [
+      33,
+      30,
+      26,
+      3,
+      0,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0047",
+    "noise_seed": 1046578281,
+    "geometry": [
+      30,
+      34,
+      30,
+      2,
+      1,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0048",
+    "noise_seed": 1855585783,
+    "geometry": [
+      30,
+      32,
+      32,
+      2,
+      0,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0049",
+    "noise_seed": 88938440,
+    "geometry": [
+      32,
+      31,
+      32,
+      3,
+      3,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0050",
+    "noise_seed": 1438100214,
+    "geometry": [
+      31,
+      31,
+      28,
+      2,
+      0,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0051",
+    "noise_seed": 225841814,
+    "geometry": [
+      34,
+      33,
+      28,
+      2,
+      3,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0052",
+    "noise_seed": 445848930,
+    "geometry": [
+      30,
+      30,
+      32,
+      2,
+      3,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0053",
+    "noise_seed": 1829251923,
+    "geometry": [
+      32,
+      29,
+      28,
+      3,
+      0,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0054",
+    "noise_seed": 465273641,
+    "geometry": [
+      34,
+      32,
+      30,
+      2,
+      3,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0055",
+    "noise_seed": 921922267,
+    "geometry": [
+      33,
+      33,
+      30,
+      2,
+      3,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0056",
+    "noise_seed": 1873555022,
+    "geometry": [
+      31,
+      33,
+      28,
+      2,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0057",
+    "noise_seed": 2029602978,
+    "geometry": [
+      33,
+      30,
+      32,
+      2,
+      0,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0058",
+    "noise_seed": 14545877,
+    "geometry": [
+      31,
+      33,
+      32,
+      3,
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0059",
+    "noise_seed": 1828120271,
+    "geometry": [
+      29,
+      29,
+      26,
+      3,
+      3,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0060",
+    "noise_seed": 92167511,
+    "geometry": [
+      32,
+      30,
+      30,
+      2,
+      3,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0061",
+    "noise_seed": 1678850048,
+    "geometry": [
+      34,
+      33,
+      30,
+      2,
+      1,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0062",
+    "noise_seed": 1470137934,
+    "geometry": [
+      29,
+      32,
+      30,
+      3,
+      0,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0063",
+    "noise_seed": 1437268135,
+    "geometry": [
+      31,
+      32,
+      28,
+      3,
+      0,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0064",
+    "noise_seed": 1549349379,
+    "geometry": [
+      32,
+      34,
+      28,
+      3,
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0065",
+    "noise_seed": 1180021997,
+    "geometry": [
+      30,
+      29,
+      28,
+      3,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0066",
+    "noise_seed": 281468346,
+    "geometry": [
+      29,
+      31,
+      32,
+      3,
+      2,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0067",
+    "noise_seed": 204242231,
+    "geometry": [
+      34,
+      30,
+      26,
+      2,
+      0,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0068",
+    "noise_seed": 1558093977,
+    "geometry": [
+      29,
+      34,
+      26,
+      3,
+      2,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0069",
+    "noise_seed": 606459725,
+    "geometry": [
+      31,
+      31,
+      32,
+      3,
+      3,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0070",
+    "noise_seed": 680659881,
+    "geometry": [
+      33,
+      34,
+      30,
+      3,
+      0,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0071",
+    "noise_seed": 1451856447,
+    "geometry": [
+      30,
+      33,
+      26,
+      3,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0072",
+    "noise_seed": 340745687,
+    "geometry": [
+      32,
+      29,
+      28,
+      2,
+      1,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0073",
+    "noise_seed": 632410927,
+    "geometry": [
+      33,
+      33,
+      32,
+      3,
+      1,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0074",
+    "noise_seed": 1898845450,
+    "geometry": [
+      33,
+      29,
+      26,
+      2,
+      2,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0075",
+    "noise_seed": 1327216720,
+    "geometry": [
+      33,
+      34,
+      30,
+      2,
+      1,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0076",
+    "noise_seed": 401453685,
+    "geometry": [
+      31,
+      32,
+      28,
+      2,
+      3,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0077",
+    "noise_seed": 502014067,
+    "geometry": [
+      31,
+      33,
+      26,
+      2,
+      1,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0078",
+    "noise_seed": 1019440375,
+    "geometry": [
+      32,
+      31,
+      26,
+      2,
+      0,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0079",
+    "noise_seed": 195255376,
+    "geometry": [
+      34,
+      31,
+      28,
+      2,
+      2,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0080",
+    "noise_seed": 1775874099,
+    "geometry": [
+      29,
+      34,
+      28,
+      2,
+      1,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0081",
+    "noise_seed": 1175208448,
+    "geometry": [
+      34,
+      29,
+      28,
+      2,
+      3,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0082",
+    "noise_seed": 561372129,
+    "geometry": [
+      31,
+      34,
+      30,
+      3,
+      1,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0083",
+    "noise_seed": 1745426240,
+    "geometry": [
+      32,
+      30,
+      26,
+      2,
+      3,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0084",
+    "noise_seed": 368619391,
+    "geometry": [
+      34,
+      30,
+      30,
+      2,
+      3,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0085",
+    "noise_seed": 562146111,
+    "geometry": [
+      30,
+      30,
+      32,
+      3,
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0086",
+    "noise_seed": 1290522173,
+    "geometry": [
+      34,
+      30,
+      30,
+      3,
+      1,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0087",
+    "noise_seed": 1389198030,
+    "geometry": [
+      31,
+      32,
+      32,
+      2,
+      0,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0088",
+    "noise_seed": 1232414245,
+    "geometry": [
+      32,
+      32,
+      28,
+      3,
+      1,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0089",
+    "noise_seed": 1881252970,
+    "geometry": [
+      33,
+      29,
+      26,
+      3,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0090",
+    "noise_seed": 881501619,
+    "geometry": [
+      30,
+      31,
+      32,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0091",
+    "noise_seed": 2078756097,
+    "geometry": [
+      30,
+      30,
+      30,
+      2,
+      1,
+      1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0092",
+    "noise_seed": 199393578,
+    "geometry": [
+      29,
+      31,
+      26,
+      3,
+      2,
+      1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0093",
+    "noise_seed": 1862378583,
+    "geometry": [
+      34,
+      30,
+      26,
+      2,
+      0,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0094",
+    "noise_seed": 620676960,
+    "geometry": [
+      34,
+      33,
+      28,
+      3,
+      1,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0095",
+    "noise_seed": 1477456498,
+    "geometry": [
+      30,
+      30,
+      26,
+      2,
+      3,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0096",
+    "noise_seed": 1553296395,
+    "geometry": [
+      33,
+      33,
+      30,
+      2,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0097",
+    "noise_seed": 6360349,
+    "geometry": [
+      29,
+      33,
+      32,
+      2,
+      2,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0098",
+    "noise_seed": 1636878073,
+    "geometry": [
+      32,
+      32,
+      26,
+      2,
+      2,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0099",
+    "noise_seed": 1855314014,
+    "geometry": [
+      30,
+      30,
+      28,
+      2,
+      3,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0100",
+    "noise_seed": 1669262938,
+    "geometry": [
+      29,
+      31,
+      26,
+      2,
+      1,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0101",
+    "noise_seed": 1930201927,
+    "geometry": [
+      33,
+      29,
+      26,
+      3,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0102",
+    "noise_seed": 526330855,
+    "geometry": [
+      30,
+      34,
+      30,
+      2,
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0103",
+    "noise_seed": 1345073663,
+    "geometry": [
+      29,
+      32,
+      26,
+      2,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0104",
+    "noise_seed": 386951437,
+    "geometry": [
+      34,
+      30,
+      32,
+      3,
+      2,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0105",
+    "noise_seed": 1314224361,
+    "geometry": [
+      29,
+      31,
+      26,
+      3,
+      2,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0106",
+    "noise_seed": 1133578030,
+    "geometry": [
+      32,
+      33,
+      28,
+      3,
+      1,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0107",
+    "noise_seed": 1221819632,
+    "geometry": [
+      32,
+      33,
+      32,
+      2,
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0108",
+    "noise_seed": 1273935067,
+    "geometry": [
+      29,
+      34,
+      28,
+      3,
+      1,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0109",
+    "noise_seed": 1584046739,
+    "geometry": [
+      34,
+      31,
+      28,
+      3,
+      0,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0110",
+    "noise_seed": 402283104,
+    "geometry": [
+      31,
+      33,
+      30,
+      2,
+      2,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0111",
+    "noise_seed": 1133444009,
+    "geometry": [
+      32,
+      34,
+      30,
+      3,
+      3,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0112",
+    "noise_seed": 668912915,
+    "geometry": [
+      30,
+      30,
+      30,
+      2,
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0113",
+    "noise_seed": 2057610548,
+    "geometry": [
+      34,
+      34,
+      32,
+      2,
+      3,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0114",
+    "noise_seed": 1852703306,
+    "geometry": [
+      33,
+      29,
+      32,
+      2,
+      2,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0115",
+    "noise_seed": 1811618874,
+    "geometry": [
+      32,
+      31,
+      28,
+      2,
+      2,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0116",
+    "noise_seed": 1587019355,
+    "geometry": [
+      34,
+      32,
+      26,
+      2,
+      1,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0117",
+    "noise_seed": 703606777,
+    "geometry": [
+      33,
+      33,
+      30,
+      2,
+      3,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0118",
+    "noise_seed": 1822637084,
+    "geometry": [
+      33,
+      29,
+      30,
+      2,
+      2,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0119",
+    "noise_seed": 650032151,
+    "geometry": [
+      29,
+      33,
+      26,
+      2,
+      2,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0120",
+    "noise_seed": 1435810812,
+    "geometry": [
+      34,
+      31,
+      28,
+      2,
+      0,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0121",
+    "noise_seed": 1502353248,
+    "geometry": [
+      30,
+      29,
+      28,
+      3,
+      0,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0122",
+    "noise_seed": 1515640774,
+    "geometry": [
+      31,
+      32,
+      26,
+      3,
+      3,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0123",
+    "noise_seed": 628252608,
+    "geometry": [
+      33,
+      30,
+      26,
+      2,
+      2,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0124",
+    "noise_seed": 2073529302,
+    "geometry": [
+      31,
+      33,
+      26,
+      3,
+      1,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0125",
+    "noise_seed": 1716535582,
+    "geometry": [
+      29,
+      34,
+      26,
+      2,
+      2,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0126",
+    "noise_seed": 16459549,
+    "geometry": [
+      32,
+      31,
+      32,
+      2,
+      2,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0127",
+    "noise_seed": 972579943,
+    "geometry": [
+      31,
+      32,
+      32,
+      2,
+      0,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0128",
+    "noise_seed": 1266280611,
+    "geometry": [
+      31,
+      34,
+      26,
+      3,
+      1,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0129",
+    "noise_seed": 1312353868,
+    "geometry": [
+      29,
+      33,
+      32,
+      2,
+      0,
+      3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0130",
+    "noise_seed": 1833046452,
+    "geometry": [
+      29,
+      34,
+      30,
+      3,
+      0,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0131",
+    "noise_seed": 292084420,
+    "geometry": [
+      33,
+      30,
+      30,
+      3,
+      3,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0132",
+    "noise_seed": 577395692,
+    "geometry": [
+      29,
+      31,
+      26,
+      2,
+      2,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0133",
+    "noise_seed": 455342302,
+    "geometry": [
+      34,
+      30,
+      32,
+      3,
+      0,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0134",
+    "noise_seed": 1954382123,
+    "geometry": [
+      32,
+      33,
+      30,
+      2,
+      3,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0135",
+    "noise_seed": 165797324,
+    "geometry": [
+      30,
+      29,
+      26,
+      2,
+      3,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0136",
+    "noise_seed": 759627808,
+    "geometry": [
+      33,
+      29,
+      26,
+      3,
+      2,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0137",
+    "noise_seed": 1804889644,
+    "geometry": [
+      31,
+      30,
+      26,
+      3,
+      1,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0138",
+    "noise_seed": 886633596,
+    "geometry": [
+      29,
+      32,
+      28,
+      3,
+      3,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0139",
+    "noise_seed": 1594165359,
+    "geometry": [
+      31,
+      32,
+      30,
+      3,
+      0,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0140",
+    "noise_seed": 2130430347,
+    "geometry": [
+      30,
+      30,
+      30,
+      3,
+      0,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0141",
+    "noise_seed": 833827604,
+    "geometry": [
+      32,
+      31,
+      26,
+      2,
+      0,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0142",
+    "noise_seed": 347525838,
+    "geometry": [
+      30,
+      34,
+      32,
+      3,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0143",
+    "noise_seed": 1738177698,
+    "geometry": [
+      34,
+      31,
+      30,
+      3,
+      0,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0144",
+    "noise_seed": 1004932942,
+    "geometry": [
+      33,
+      29,
+      28,
+      2,
+      2,
+      1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0145",
+    "noise_seed": 727386070,
+    "geometry": [
+      30,
+      33,
+      28,
+      3,
+      2,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0146",
+    "noise_seed": 385942423,
+    "geometry": [
+      32,
+      32,
+      26,
+      3,
+      3,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0147",
+    "noise_seed": 190431133,
+    "geometry": [
+      33,
+      31,
+      28,
+      3,
+      3,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0148",
+    "noise_seed": 967105313,
+    "geometry": [
+      33,
+      33,
+      30,
+      3,
+      3,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0149",
+    "noise_seed": 1958096420,
+    "geometry": [
+      34,
+      34,
+      28,
+      2,
+      2,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0150",
+    "noise_seed": 444729379,
+    "geometry": [
+      30,
+      33,
+      32,
+      3,
+      2,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0151",
+    "noise_seed": 1992839820,
+    "geometry": [
+      32,
+      31,
+      32,
+      2,
+      1,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0152",
+    "noise_seed": 257104966,
+    "geometry": [
+      32,
+      32,
+      26,
+      2,
+      1,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0153",
+    "noise_seed": 429774617,
+    "geometry": [
+      32,
+      29,
+      32,
+      3,
+      3,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0154",
+    "noise_seed": 1770036305,
+    "geometry": [
+      30,
+      29,
+      30,
+      2,
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0155",
+    "noise_seed": 1397093681,
+    "geometry": [
+      31,
+      32,
+      26,
+      3,
+      1,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0156",
+    "noise_seed": 1985560471,
+    "geometry": [
+      34,
+      34,
+      26,
+      2,
+      2,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0157",
+    "noise_seed": 190251810,
+    "geometry": [
+      34,
+      29,
+      26,
+      2,
+      1,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0158",
+    "noise_seed": 454749163,
+    "geometry": [
+      30,
+      34,
+      30,
+      3,
+      1,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0159",
+    "noise_seed": 1453555189,
+    "geometry": [
+      32,
+      31,
+      26,
+      2,
+      2,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0160",
+    "noise_seed": 861557005,
+    "geometry": [
+      30,
+      33,
+      26,
+      2,
+      3,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0161",
+    "noise_seed": 284139962,
+    "geometry": [
+      31,
+      29,
+      28,
+      3,
+      1,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0162",
+    "noise_seed": 2076485912,
+    "geometry": [
+      32,
+      33,
+      28,
+      3,
+      2,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0163",
+    "noise_seed": 763289972,
+    "geometry": [
+      31,
+      30,
+      28,
+      3,
+      0,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0164",
+    "noise_seed": 1626530419,
+    "geometry": [
+      34,
+      30,
+      28,
+      3,
+      0,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0165",
+    "noise_seed": 1252030983,
+    "geometry": [
+      34,
+      32,
+      28,
+      3,
+      1,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0166",
+    "noise_seed": 1286809177,
+    "geometry": [
+      34,
+      30,
+      32,
+      3,
+      1,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0167",
+    "noise_seed": 329635954,
+    "geometry": [
+      29,
+      29,
+      30,
+      3,
+      0,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0168",
+    "noise_seed": 571897810,
+    "geometry": [
+      34,
+      31,
+      28,
+      2,
+      2,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0169",
+    "noise_seed": 1875456106,
+    "geometry": [
+      30,
+      34,
+      28,
+      3,
+      1,
+      3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0170",
+    "noise_seed": 2094908014,
+    "geometry": [
+      34,
+      30,
+      30,
+      2,
+      2,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0171",
+    "noise_seed": 536705147,
+    "geometry": [
+      31,
+      31,
+      28,
+      3,
+      2,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0172",
+    "noise_seed": 108818301,
+    "geometry": [
+      31,
+      33,
+      32,
+      3,
+      1,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0173",
+    "noise_seed": 1531242389,
+    "geometry": [
+      29,
+      30,
+      28,
+      3,
+      1,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0174",
+    "noise_seed": 1524452202,
+    "geometry": [
+      34,
+      30,
+      28,
+      2,
+      1,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0175",
+    "noise_seed": 415801602,
+    "geometry": [
+      31,
+      34,
+      26,
+      3,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0176",
+    "noise_seed": 575066069,
+    "geometry": [
+      33,
+      31,
+      30,
+      2,
+      1,
+      3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0177",
+    "noise_seed": 2011516669,
+    "geometry": [
+      30,
+      29,
+      32,
+      3,
+      2,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0178",
+    "noise_seed": 95780446,
+    "geometry": [
+      31,
+      32,
+      26,
+      2,
+      1,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0179",
+    "noise_seed": 1273318796,
+    "geometry": [
+      29,
+      33,
+      30,
+      3,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0180",
+    "noise_seed": 15140337,
+    "geometry": [
+      32,
+      30,
+      30,
+      2,
+      3,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0181",
+    "noise_seed": 872392236,
+    "geometry": [
+      34,
+      33,
+      32,
+      3,
+      3,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0182",
+    "noise_seed": 1905666501,
+    "geometry": [
+      30,
+      32,
+      26,
+      3,
+      3,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0183",
+    "noise_seed": 860623604,
+    "geometry": [
+      31,
+      33,
+      32,
+      2,
+      0,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0184",
+    "noise_seed": 817791015,
+    "geometry": [
+      30,
+      30,
+      30,
+      3,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0185",
+    "noise_seed": 811021668,
+    "geometry": [
+      29,
+      31,
+      30,
+      3,
+      2,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0186",
+    "noise_seed": 2018607298,
+    "geometry": [
+      30,
+      29,
+      30,
+      3,
+      3,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0187",
+    "noise_seed": 1808898971,
+    "geometry": [
+      33,
+      32,
+      32,
+      2,
+      0,
+      3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0188",
+    "noise_seed": 2964312,
+    "geometry": [
+      34,
+      32,
+      30,
+      3,
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0189",
+    "noise_seed": 182833344,
+    "geometry": [
+      30,
+      32,
+      32,
+      2,
+      0,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0190",
+    "noise_seed": 1067265580,
+    "geometry": [
+      31,
+      30,
+      30,
+      2,
+      3,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0191",
+    "noise_seed": 1630560385,
+    "geometry": [
+      30,
+      31,
+      26,
+      3,
+      1,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0192",
+    "noise_seed": 1531103294,
+    "geometry": [
+      33,
+      34,
+      28,
+      2,
+      1,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0193",
+    "noise_seed": 682714519,
+    "geometry": [
+      32,
+      31,
+      30,
+      2,
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0194",
+    "noise_seed": 780202008,
+    "geometry": [
+      33,
+      29,
+      32,
+      2,
+      1,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0195",
+    "noise_seed": 409310936,
+    "geometry": [
+      29,
+      31,
+      32,
+      2,
+      0,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0196",
+    "noise_seed": 243895780,
+    "geometry": [
+      33,
+      30,
+      28,
+      3,
+      0,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0197",
+    "noise_seed": 2040013795,
+    "geometry": [
+      30,
+      31,
+      30,
+      2,
+      3,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0198",
+    "noise_seed": 283211447,
+    "geometry": [
+      29,
+      31,
+      32,
+      2,
+      2,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0199",
+    "noise_seed": 1207842090,
+    "geometry": [
+      33,
+      33,
+      26,
+      3,
+      0,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0200",
+    "noise_seed": 1355254597,
+    "geometry": [
+      30,
+      30,
+      28,
+      2,
+      0,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0201",
+    "noise_seed": 333440981,
+    "geometry": [
+      29,
+      30,
+      28,
+      3,
+      1,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0202",
+    "noise_seed": 1731164249,
+    "geometry": [
+      31,
+      30,
+      30,
+      2,
+      1,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0203",
+    "noise_seed": 1341724371,
+    "geometry": [
+      30,
+      34,
+      28,
+      3,
+      1,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0204",
+    "noise_seed": 1200770471,
+    "geometry": [
+      33,
+      29,
+      28,
+      2,
+      2,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0205",
+    "noise_seed": 829416472,
+    "geometry": [
+      34,
+      34,
+      26,
+      3,
+      2,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0206",
+    "noise_seed": 366807702,
+    "geometry": [
+      30,
+      31,
+      28,
+      2,
+      0,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0207",
+    "noise_seed": 445797506,
+    "geometry": [
+      34,
+      31,
+      32,
+      2,
+      0,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0208",
+    "noise_seed": 1248429089,
+    "geometry": [
+      31,
+      29,
+      32,
+      2,
+      2,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0209",
+    "noise_seed": 257774924,
+    "geometry": [
+      34,
+      34,
+      32,
+      3,
+      1,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0210",
+    "noise_seed": 547702661,
+    "geometry": [
+      33,
+      32,
+      30,
+      2,
+      3,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0211",
+    "noise_seed": 1473780992,
+    "geometry": [
+      33,
+      30,
+      30,
+      2,
+      1,
+      1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0212",
+    "noise_seed": 666695495,
+    "geometry": [
+      30,
+      31,
+      32,
+      3,
+      0,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0213",
+    "noise_seed": 1934455243,
+    "geometry": [
+      30,
+      33,
+      32,
+      2,
+      2,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0214",
+    "noise_seed": 230870659,
+    "geometry": [
+      29,
+      30,
+      30,
+      3,
+      0,
+      1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0215",
+    "noise_seed": 1438749815,
+    "geometry": [
+      29,
+      34,
+      30,
+      3,
+      0,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0216",
+    "noise_seed": 1049134631,
+    "geometry": [
+      34,
+      34,
+      32,
+      3,
+      2,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0217",
+    "noise_seed": 1919517885,
+    "geometry": [
+      31,
+      34,
+      30,
+      2,
+      3,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0218",
+    "noise_seed": 740939735,
+    "geometry": [
+      31,
+      29,
+      30,
+      2,
+      1,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0219",
+    "noise_seed": 647886166,
+    "geometry": [
+      29,
+      30,
+      26,
+      3,
+      3,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0220",
+    "noise_seed": 2123645920,
+    "geometry": [
+      31,
+      31,
+      32,
+      3,
+      0,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0221",
+    "noise_seed": 448811693,
+    "geometry": [
+      31,
+      29,
+      26,
+      2,
+      3,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0222",
+    "noise_seed": 668207940,
+    "geometry": [
+      31,
+      33,
+      32,
+      2,
+      1,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0223",
+    "noise_seed": 152342268,
+    "geometry": [
+      32,
+      29,
+      32,
+      2,
+      1,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0224",
+    "noise_seed": 995021287,
+    "geometry": [
+      31,
+      29,
+      32,
+      2,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0225",
+    "noise_seed": 59842254,
+    "geometry": [
+      30,
+      32,
+      32,
+      2,
+      3,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0226",
+    "noise_seed": 614911047,
+    "geometry": [
+      29,
+      30,
+      26,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0227",
+    "noise_seed": 841914974,
+    "geometry": [
+      32,
+      29,
+      30,
+      3,
+      3,
+      1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0228",
+    "noise_seed": 1913389692,
+    "geometry": [
+      31,
+      30,
+      32,
+      2,
+      3,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0229",
+    "noise_seed": 776504005,
+    "geometry": [
+      34,
+      29,
+      30,
+      3,
+      0,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0230",
+    "noise_seed": 205272381,
+    "geometry": [
+      29,
+      32,
+      32,
+      2,
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0231",
+    "noise_seed": 726116860,
+    "geometry": [
+      29,
+      34,
+      32,
+      3,
+      1,
+      3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0232",
+    "noise_seed": 1969436212,
+    "geometry": [
+      29,
+      29,
+      30,
+      3,
+      0,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0233",
+    "noise_seed": 1397054586,
+    "geometry": [
+      33,
+      33,
+      28,
+      2,
+      1,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0234",
+    "noise_seed": 2146767996,
+    "geometry": [
+      30,
+      34,
+      32,
+      3,
+      1,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0235",
+    "noise_seed": 1243648765,
+    "geometry": [
+      34,
+      32,
+      26,
+      2,
+      3,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0236",
+    "noise_seed": 1241554091,
+    "geometry": [
+      33,
+      34,
+      28,
+      2,
+      1,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0237",
+    "noise_seed": 249781790,
+    "geometry": [
+      30,
+      31,
+      26,
+      3,
+      1,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0238",
+    "noise_seed": 346233322,
+    "geometry": [
+      30,
+      31,
+      26,
+      3,
+      2,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0239",
+    "noise_seed": 565710087,
+    "geometry": [
+      34,
+      33,
+      26,
+      3,
+      0,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0240",
+    "noise_seed": 186374880,
+    "geometry": [
+      30,
+      32,
+      30,
+      3,
+      3,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0241",
+    "noise_seed": 438172374,
+    "geometry": [
+      31,
+      29,
+      30,
+      2,
+      1,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0242",
+    "noise_seed": 91519675,
+    "geometry": [
+      31,
+      29,
+      28,
+      3,
+      2,
+      3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0243",
+    "noise_seed": 685572261,
+    "geometry": [
+      32,
+      31,
+      26,
+      3,
+      1,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0244",
+    "noise_seed": 1182501190,
+    "geometry": [
+      29,
+      34,
+      30,
+      2,
+      2,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0245",
+    "noise_seed": 792467469,
+    "geometry": [
+      32,
+      30,
+      28,
+      2,
+      1,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0246",
+    "noise_seed": 1278022659,
+    "geometry": [
+      31,
+      30,
+      32,
+      2,
+      1,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0247",
+    "noise_seed": 1796534370,
+    "geometry": [
+      31,
+      33,
+      28,
+      2,
+      3,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0248",
+    "noise_seed": 815764282,
+    "geometry": [
+      34,
+      34,
+      26,
+      3,
+      2,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0249",
+    "noise_seed": 1643818674,
+    "geometry": [
+      34,
+      33,
+      26,
+      3,
+      3,
+      3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0250",
+    "noise_seed": 1812398358,
+    "geometry": [
+      34,
+      31,
+      30,
+      2,
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0251",
+    "noise_seed": 1013492414,
+    "geometry": [
+      30,
+      33,
+      32,
+      2,
+      3,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0252",
+    "noise_seed": 2112092083,
+    "geometry": [
+      29,
+      31,
+      28,
+      2,
+      2,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0253",
+    "noise_seed": 2123397442,
+    "geometry": [
+      29,
+      31,
+      28,
+      3,
+      2,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0254",
+    "noise_seed": 952323317,
+    "geometry": [
+      34,
+      34,
+      28,
+      3,
+      2,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0255",
+    "noise_seed": 1152858548,
+    "geometry": [
+      29,
+      31,
+      30,
+      2,
+      1,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0256",
+    "noise_seed": 76172764,
+    "geometry": [
+      31,
+      34,
+      26,
+      2,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0257",
+    "noise_seed": 586016300,
+    "geometry": [
+      33,
+      29,
+      26,
+      3,
+      0,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0258",
+    "noise_seed": 405268102,
+    "geometry": [
+      33,
+      31,
+      30,
+      3,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0259",
+    "noise_seed": 211366516,
+    "geometry": [
+      30,
+      34,
+      26,
+      2,
+      1,
+      3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0260",
+    "noise_seed": 962558042,
+    "geometry": [
+      34,
+      32,
+      32,
+      2,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0261",
+    "noise_seed": 965043220,
+    "geometry": [
+      31,
+      34,
+      30,
+      3,
+      1,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0262",
+    "noise_seed": 942005751,
+    "geometry": [
+      30,
+      33,
+      32,
+      2,
+      0,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0263",
+    "noise_seed": 714244747,
+    "geometry": [
+      33,
+      30,
+      26,
+      3,
+      0,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0264",
+    "noise_seed": 1388628711,
+    "geometry": [
+      33,
+      32,
+      32,
+      3,
+      1,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0265",
+    "noise_seed": 925853570,
+    "geometry": [
+      29,
+      33,
+      26,
+      3,
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0266",
+    "noise_seed": 659622891,
+    "geometry": [
+      30,
+      34,
+      28,
+      2,
+      2,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0267",
+    "noise_seed": 1857699572,
+    "geometry": [
+      29,
+      31,
+      26,
+      3,
+      0,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0268",
+    "noise_seed": 1176940748,
+    "geometry": [
+      31,
+      32,
+      32,
+      2,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0269",
+    "noise_seed": 1902140960,
+    "geometry": [
+      32,
+      32,
+      26,
+      3,
+      3,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0270",
+    "noise_seed": 2061431003,
+    "geometry": [
+      30,
+      30,
+      32,
+      3,
+      3,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0271",
+    "noise_seed": 517103345,
+    "geometry": [
+      31,
+      29,
+      30,
+      3,
+      0,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0272",
+    "noise_seed": 1389726321,
+    "geometry": [
+      31,
+      29,
+      30,
+      3,
+      0,
+      1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0273",
+    "noise_seed": 630610899,
+    "geometry": [
+      34,
+      29,
+      28,
+      2,
+      1,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0274",
+    "noise_seed": 1891376041,
+    "geometry": [
+      33,
+      30,
+      28,
+      2,
+      3,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0275",
+    "noise_seed": 1579882514,
+    "geometry": [
+      32,
+      30,
+      28,
+      3,
+      2,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0276",
+    "noise_seed": 55119839,
+    "geometry": [
+      30,
+      33,
+      30,
+      3,
+      3,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0277",
+    "noise_seed": 315680962,
+    "geometry": [
+      30,
+      33,
+      32,
+      3,
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0278",
+    "noise_seed": 302011738,
+    "geometry": [
+      34,
+      33,
+      28,
+      2,
+      1,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0279",
+    "noise_seed": 1336684351,
+    "geometry": [
+      32,
+      32,
+      26,
+      2,
+      3,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0280",
+    "noise_seed": 930807583,
+    "geometry": [
+      34,
+      34,
+      26,
+      2,
+      1,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0281",
+    "noise_seed": 603149940,
+    "geometry": [
+      31,
+      33,
+      26,
+      2,
+      3,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0282",
+    "noise_seed": 2020794295,
+    "geometry": [
+      34,
+      33,
+      28,
+      2,
+      2,
+      3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0283",
+    "noise_seed": 1350316328,
+    "geometry": [
+      34,
+      29,
+      30,
+      2,
+      3,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0284",
+    "noise_seed": 1660776716,
+    "geometry": [
+      33,
+      32,
+      30,
+      3,
+      1,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0285",
+    "noise_seed": 138213411,
+    "geometry": [
+      29,
+      31,
+      32,
+      3,
+      3,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0286",
+    "noise_seed": 100284407,
+    "geometry": [
+      32,
+      32,
+      30,
+      2,
+      0,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0287",
+    "noise_seed": 1525666751,
+    "geometry": [
+      30,
+      31,
+      30,
+      3,
+      2,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0288",
+    "noise_seed": 772625752,
+    "geometry": [
+      32,
+      34,
+      26,
+      2,
+      0,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0289",
+    "noise_seed": 1694142969,
+    "geometry": [
+      34,
+      32,
+      28,
+      2,
+      3,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0290",
+    "noise_seed": 287460720,
+    "geometry": [
+      32,
+      34,
+      28,
+      2,
+      0,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0291",
+    "noise_seed": 733938124,
+    "geometry": [
+      34,
+      31,
+      26,
+      3,
+      2,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0292",
+    "noise_seed": 1067167360,
+    "geometry": [
+      33,
+      33,
+      30,
+      3,
+      1,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0293",
+    "noise_seed": 160037775,
+    "geometry": [
+      33,
+      33,
+      32,
+      2,
+      0,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0294",
+    "noise_seed": 579233529,
+    "geometry": [
+      30,
+      30,
+      30,
+      2,
+      2,
+      3,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0295",
+    "noise_seed": 1856739753,
+    "geometry": [
+      34,
+      32,
+      30,
+      2,
+      2,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "train_0296",
+    "noise_seed": 602155464,
+    "geometry": [
+      29,
+      29,
+      28,
+      2,
+      3,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "train_0297",
+    "noise_seed": 317098106,
+    "geometry": [
+      34,
+      34,
+      28,
+      3,
+      1,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0298",
+    "noise_seed": 691467235,
+    "geometry": [
+      30,
+      33,
+      30,
+      3,
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "train_0299",
+    "noise_seed": 1122583318,
+    "geometry": [
+      31,
+      29,
+      28,
+      3,
+      0,
+      -5,
+      6
+    ]
+  }
+]

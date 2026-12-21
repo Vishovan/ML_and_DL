@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+**/.venv/
+**/.venv-*/
+__pycache__/
+*.pyc
+.idea/
+.env
+.env.*
+Lectures/
+*.zip
+**/data/chroma/
+**/*.sqlite3
+LLM/project/

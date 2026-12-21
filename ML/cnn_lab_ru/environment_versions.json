@@ -1,0 +1,7 @@
+{
+  "torch": "2.14.1+cpu",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "nbformat": "5.11.1",
+  "python": "3.12.14"
+}

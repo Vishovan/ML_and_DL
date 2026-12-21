@@ -1,0 +1,5402 @@
+[
+  {
+    "family_id": "train_0000",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0000",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0001",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0001",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0002",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0002",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0003",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0003",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0004",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0004",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0005",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0005",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0006",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0006",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0007",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0007",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0008",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0008",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0009",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0009",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0010",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0010",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0011",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0011",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0012",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0012",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0013",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0013",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0014",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0014",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0015",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0015",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0016",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0016",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0017",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0017",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0018",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0018",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0019",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0019",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0020",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0020",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0021",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0021",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0022",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0022",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0023",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0023",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0024",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0024",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0025",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0025",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0026",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0026",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0027",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0027",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0028",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0028",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0029",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0029",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0030",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0030",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0031",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0031",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0032",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0032",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0033",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0033",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0034",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0034",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0035",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0035",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0036",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0036",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0037",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0037",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0038",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0038",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0039",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0039",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0040",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0040",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0041",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0041",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0042",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0042",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0043",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0043",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0044",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0044",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0045",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0045",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0046",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0046",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0047",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0047",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0048",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0048",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0049",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0049",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0050",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0050",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0051",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0051",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0052",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0052",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0053",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0053",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0054",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0054",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0055",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0055",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0056",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0056",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0057",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0057",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0058",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0058",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0059",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0059",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0060",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0060",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0061",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0061",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0062",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0062",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0063",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0063",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0064",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0064",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0065",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0065",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0066",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0066",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0067",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0067",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0068",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0068",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0069",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0069",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0070",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0070",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0071",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0071",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0072",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0072",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0073",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0073",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0074",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0074",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0075",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0075",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0076",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0076",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0077",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0077",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0078",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0078",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0079",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0079",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0080",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0080",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0081",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0081",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0082",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0082",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0083",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0083",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0084",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0084",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0085",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0085",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0086",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0086",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0087",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0087",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0088",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0088",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0089",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0089",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0090",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0090",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0091",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0091",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0092",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0092",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0093",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0093",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0094",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0094",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0095",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0095",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0096",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0096",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0097",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0097",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0098",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0098",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0099",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0099",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0100",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0100",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0101",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0101",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0102",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0102",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0103",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0103",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0104",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0104",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0105",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0105",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0106",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0106",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0107",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0107",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0108",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0108",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0109",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0109",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0110",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0110",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0111",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0111",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0112",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0112",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0113",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0113",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0114",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0114",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0115",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0115",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0116",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0116",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0117",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0117",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0118",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0118",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0119",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0119",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0120",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0120",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0121",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0121",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0122",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0122",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0123",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0123",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0124",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0124",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0125",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0125",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0126",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0126",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0127",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0127",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0128",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0128",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0129",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0129",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0130",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0130",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0131",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0131",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0132",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0132",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0133",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0133",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0134",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0134",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0135",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0135",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0136",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0136",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0137",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0137",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0138",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0138",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0139",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0139",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0140",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0140",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0141",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0141",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0142",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0142",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0143",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0143",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0144",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0144",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0145",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0145",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0146",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0146",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0147",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0147",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0148",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0148",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0149",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0149",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0150",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0150",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0151",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0151",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0152",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0152",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0153",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0153",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0154",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0154",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0155",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0155",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0156",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0156",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0157",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0157",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0158",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0158",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0159",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0159",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0160",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0160",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0161",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0161",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0162",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0162",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0163",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0163",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0164",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0164",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0165",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0165",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0166",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0166",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0167",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0167",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0168",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0168",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0169",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0169",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0170",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0170",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0171",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0171",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0172",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0172",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0173",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0173",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0174",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0174",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0175",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0175",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0176",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0176",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0177",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0177",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0178",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0178",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0179",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0179",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0180",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0180",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0181",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0181",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0182",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0182",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0183",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0183",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0184",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0184",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0185",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0185",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0186",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0186",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0187",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0187",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0188",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0188",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0189",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0189",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0190",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0190",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0191",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0191",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0192",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0192",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0193",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0193",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0194",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0194",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0195",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0195",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0196",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0196",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0197",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0197",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0198",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0198",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0199",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0199",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0200",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0200",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0201",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0201",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0202",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0202",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0203",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0203",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0204",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0204",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0205",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0205",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0206",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0206",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0207",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0207",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0208",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0208",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0209",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0209",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0210",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0210",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0211",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0211",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0212",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0212",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0213",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0213",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0214",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0214",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0215",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0215",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0216",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0216",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0217",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0217",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0218",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0218",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0219",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0219",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0220",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0220",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0221",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0221",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0222",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0222",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0223",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0223",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0224",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0224",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0225",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0225",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0226",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0226",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0227",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0227",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0228",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0228",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0229",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0229",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0230",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0230",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0231",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0231",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0232",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0232",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0233",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0233",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0234",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0234",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0235",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0235",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0236",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0236",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0237",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0237",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0238",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0238",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0239",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0239",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0240",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0240",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0241",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0241",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0242",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0242",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0243",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0243",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0244",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0244",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0245",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0245",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0246",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0246",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0247",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0247",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0248",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0248",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0249",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0249",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0250",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0250",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0251",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0251",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0252",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0252",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0253",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0253",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0254",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0254",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0255",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0255",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0256",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0256",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0257",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0257",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0258",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0258",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0259",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0259",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0260",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0260",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0261",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0261",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0262",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0262",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0263",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0263",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0264",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0264",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0265",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0265",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0266",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0266",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0267",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0267",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0268",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0268",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0269",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0269",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0270",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0270",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0271",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0271",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0272",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0272",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0273",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0273",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0274",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0274",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0275",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0275",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0276",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0276",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0277",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0277",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0278",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0278",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0279",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0279",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0280",
+    "label": 0,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0280",
+    "label": 1,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0281",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0281",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0282",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0282",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0283",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0283",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0284",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0284",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0285",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0285",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0286",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0286",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0287",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0287",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0288",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0288",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0289",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0289",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0290",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0290",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0291",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 26,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0291",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 26,
+    "thickness": 3,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0292",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0292",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0293",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 32,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0293",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 32,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0294",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0294",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0295",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0295",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 2,
+    "gap": 6
+  },
+  {
+    "family_id": "train_0296",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 2,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0296",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 2,
+    "gap": 10
+  },
+  {
+    "family_id": "train_0297",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0297",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0298",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 0,
+    "width": 30,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0298",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 1,
+    "width": 30,
+    "thickness": 3,
+    "gap": 8
+  },
+  {
+    "family_id": "train_0299",
+    "label": 0,
+    "biased_bg": 1,
+    "balanced_bg": 1,
+    "width": 28,
+    "thickness": 3,
+    "gap": 0
+  },
+  {
+    "family_id": "train_0299",
+    "label": 1,
+    "biased_bg": 0,
+    "balanced_bg": 0,
+    "width": 28,
+    "thickness": 3,
+    "gap": 6
+  }
+]

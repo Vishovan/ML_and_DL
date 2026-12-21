@@ -1,0 +1,179 @@
+{
+  "task": "equivalence",
+  "stage": "buggy",
+  "solver": "4.16.0.0",
+  "library": "/opt/homebrew/lib/libz3.dylib",
+  "precondition": {
+    "status": "sat",
+    "seconds": 0.000976,
+    "inputs": {
+      "x": 0,
+      "lower": 0,
+      "upper": 0
+    }
+  },
+  "initial_tests": {
+    "count": 8,
+    "buggy_passed": 3,
+    "buggy_failed": 5,
+    "cases": [
+      {
+        "inputs": [
+          3,
+          5,
+          10
+        ],
+        "expected": [
+          5
+        ],
+        "buggy_output": [
+          0
+        ],
+        "buggy_passed": false,
+        "buggy_symbolic_output": [
+          0
+        ]
+      },
+      {
+        "inputs": [
+          7,
+          5,
+          10
+        ],
+        "expected": [
+          7
+        ],
+        "buggy_output": [
+          7
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          7
+        ]
+      },
+      {
+        "inputs": [
+          11,
+          5,
+          10
+        ],
+        "expected": [
+          10
+        ],
+        "buggy_output": [
+          5
+        ],
+        "buggy_passed": false,
+        "buggy_symbolic_output": [
+          5
+        ]
+      },
+      {
+        "inputs": [
+          10,
+          10,
+          10
+        ],
+        "expected": [
+          10
+        ],
+        "buggy_output": [
+          10
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          10
+        ]
+      },
+      {
+        "inputs": [
+          0,
+          5,
+          5
+        ],
+        "expected": [
+          5
+        ],
+        "buggy_output": [
+          0
+        ],
+        "buggy_passed": false,
+        "buggy_symbolic_output": [
+          0
+        ]
+      },
+      {
+        "inputs": [
+          -12,
+          -11,
+          0
+        ],
+        "expected": [
+          -11
+        ],
+        "buggy_output": [
+          0
+        ],
+        "buggy_passed": false,
+        "buggy_symbolic_output": [
+          0
+        ]
+      },
+      {
+        "inputs": [
+          -15,
+          -15,
+          -10
+        ],
+        "expected": [
+          -15
+        ],
+        "buggy_output": [
+          -15
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          -15
+        ]
+      },
+      {
+        "inputs": [
+          -1,
+          -10,
+          -3
+        ],
+        "expected": [
+          -3
+        ],
+        "buggy_output": [
+          7
+        ],
+        "buggy_passed": false,
+        "buggy_symbolic_output": [
+          7
+        ]
+      }
+    ],
+    "encoding_case_checks": 8
+  },
+  "precondition_sha256": "5dd691f884a9b91fed554d08c81a3c23e176a556556360472ff7058bdd269295",
+  "specification_sha256": "33208566020b255273adf0dad761c36e22bd49547378b193bdbe3a064e9bff04",
+  "buggy": {
+    "status": "sat",
+    "seconds": 0.001476,
+    "inputs": {
+      "x": -1,
+      "lower": -3,
+      "upper": -2
+    },
+    "executable_output": [
+      1
+    ],
+    "symbolic_output": [
+      1
+    ],
+    "counterexample_reproduced": true,
+    "postcondition_holds": false
+  },
+  "scope": "Bug discovery and replay only; repair not verified yet."
+}

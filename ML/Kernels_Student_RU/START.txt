@@ -1,0 +1,1 @@
+Откройте ноутбук рядом с data/. Нужны Python 3, numpy, matplotlib, Jupyter. Сначала ручные задачи на листе, затем код. Функции с NotImplementedError нужно реализовать. Не открывайте test.csv до раздела 6.

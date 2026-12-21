@@ -1,0 +1,170 @@
+{
+  "n_train": 4457,
+  "n_val": 557,
+  "n_test": 558,
+  "vocab": 1722,
+  "matrix_shape": [
+    4457,
+    1722
+  ],
+  "phi_y": 0.13708772717074266,
+  "train": {
+    "accuracy": 0.9851918330715728,
+    "n": 4457,
+    "spam": 611,
+    "ham": 3846,
+    "tp": 566,
+    "fp": 21,
+    "tn": 3825,
+    "fn": 45
+  },
+  "val": {
+    "accuracy": 0.9838420107719928,
+    "n": 557,
+    "spam": 69,
+    "ham": 488,
+    "tp": 63,
+    "fp": 3,
+    "tn": 485,
+    "fn": 6
+  },
+  "test": {
+    "accuracy": 0.978494623655914,
+    "n": 558,
+    "spam": 67,
+    "ham": 491,
+    "tp": 60,
+    "fp": 5,
+    "tn": 486,
+    "fn": 7
+  },
+  "top": [
+    {
+      "word": "claim",
+      "score": 5.71783837022153,
+      "phi_spam": 0.0065619873447386925,
+      "phi_ham": 2.156799309824221e-05,
+      "count_spam": 83,
+      "count_ham": 0,
+      "docs_spam": 79,
+      "docs_ham": 0
+    },
+    {
+      "word": "won",
+      "score": 5.115662967867312,
+      "phi_spam": 0.003593469260214046,
+      "phi_ham": 2.156799309824221e-05,
+      "count_spam": 45,
+      "count_ham": 0,
+      "docs_spam": 45,
+      "docs_ham": 0
+    },
+    {
+      "word": "prize",
+      "score": 5.093684061148537,
+      "phi_spam": 0.003515350363252871,
+      "phi_ham": 2.156799309824221e-05,
+      "count_spam": 44,
+      "count_ham": 0,
+      "docs_spam": 40,
+      "docs_ham": 0
+    },
+    {
+      "word": "tone",
+      "score": 4.8133820959943785,
+      "phi_spam": 0.0026560424966799467,
+      "phi_ham": 2.156799309824221e-05,
+      "count_spam": 33,
+      "count_ham": 0,
+      "docs_spam": 28,
+      "docs_ham": 0
+    },
+    {
+      "word": "urgent!",
+      "score": 4.783529132844697,
+      "phi_spam": 0.002577923599718772,
+      "phi_ham": 2.156799309824221e-05,
+      "count_spam": 32,
+      "count_ham": 0,
+      "docs_spam": 32,
+      "docs_ham": 0
+    },
+    {
+      "word": "awarded",
+      "score": 4.752757474177943,
+      "phi_spam": 0.002499804702757597,
+      "phi_ham": 2.156799309824221e-05,
+      "count_spam": 31,
+      "count_ham": 0,
+      "docs_spam": 31,
+      "docs_ham": 0
+    },
+    {
+      "word": "entry",
+      "score": 4.582858437382546,
+      "phi_spam": 0.0021092102179517225,
+      "phi_ham": 2.156799309824221e-05,
+      "count_spam": 26,
+      "count_ham": 0,
+      "docs_spam": 21,
+      "docs_ham": 0
+    },
+    {
+      "word": "£1000",
+      "score": 4.545118109399699,
+      "phi_spam": 0.0020310913209905476,
+      "phi_ham": 2.156799309824221e-05,
+      "count_spam": 25,
+      "count_ham": 0,
+      "docs_spam": 25,
+      "docs_ham": 0
+    }
+  ],
+  "top5_from_function": [
+    "claim",
+    "won",
+    "prize",
+    "tone",
+    "urgent!"
+  ],
+  "empty_token_in_dict": true,
+  "example": {
+    "label": "spam",
+    "message": "YOUR CHANCE TO BE ON A REALITY FANTASY SHOW call now = 08707509020 Just 20p per min NTT Ltd, PO Box 1327 Croydon CR9 5WB 0870 is a national = rate call",
+    "words": [
+      "your",
+      "chance",
+      "to",
+      "be",
+      "on",
+      "a",
+      "reality",
+      "fantasy",
+      "show",
+      "call",
+      "now",
+      "=",
+      "08707509020",
+      "just",
+      "20p",
+      "per",
+      "min",
+      "ntt",
+      "ltd,",
+      "po",
+      "box",
+      "1327",
+      "croydon",
+      "cr9",
+      "5wb",
+      "0870",
+      "is",
+      "a",
+      "national",
+      "=",
+      "rate",
+      "call"
+    ]
+  },
+  "nnz_frac_train": 0.0065540457962353915
+}

@@ -1,0 +1,5 @@
+tokens_before_cut,tokens_after_cut,n_boundaries,contained_no_overlap,contained_overlap
+50,10,4861,0.007,0.749
+60,20,4861,0.003,0.749
+80,20,4861,0.002,0.748
+100,20,4861,0.001,0.498

@@ -1,0 +1,11 @@
+id,group,question,n_relevant,hit5_dense,hit5_bm25,hit5_hybrid
+hard_tdxd,hard,Which antibody-drug conjugate abbreviated T-DXd is named for HER2-low breast cancer?,4,1.0,1.0,1.0
+hard_1325,hard,What exact Ki67 index cut point of 13.25% separated luminal B from luminal A tumors?,1,1.0,1.0,1.0
+hard_allred,hard,"Which previously unreported Allred patterns 3 + 0, 4 + 0, and 5 + 0 appeared only with quantitative ER scoring?",2,1.0,1.0,1.0
+hard_sp142,hard,Which company is listed with the PD-L1 antibody clone SP142?,1,0.0,0.0,0.0
+hard_4b5,hard,"What is the clone name 4B5 of the PATHWAY anti-HER-2/neu antibody, and which vendor produces it?",1,1.0,1.0,1.0
+easy_reread,easy,Does asking experts to judge the same proliferation stain a second time remove the disagreement between them?,2,0.0,0.0,0.0
+easy_multi,easy,How can a laboratory look at several proteins together in one slice of tissue?,2,0.0,0.0,0.0
+easy_survival,easy,"Once an aggressive breast tumor has already spread, about how long do patients live according to the review that puts this survival a little over one year?",1,1.0,0.0,0.0
+easy_er,easy,Why might a stain for the estrogen receptor be wrong in roughly one laboratory out of five worldwide?,1,0.0,0.0,0.0
+easy_image,easy,Which free image program is paired with a plugin that scores brown antibody staining?,1,1.0,0.0,1.0

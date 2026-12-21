@@ -1,0 +1,242 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{russian}
+\setotherlanguage{english}
+\setmainfont{Times New Roman}
+\setsansfont{Helvetica}
+\setmonofont{PT Mono}[Scale=0.82]
+
+\usepackage[a4paper,margin=2.1cm]{geometry}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{setspace}
+\setstretch{1.05}
+\emergencystretch=2.5em
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{1.25em}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+
+\captionsetup{font=small,skip=4pt}
+\graphicspath{{figures/}}
+
+\title{Эксперименты над RAG:\\иммуногистохимия рака молочной железы}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\vspace{-2.2em}
+
+\section{Корпус}
+
+Корпус --- 22 документа, 213\,729 слов после очистки от колонтитулов, номеров страниц и списков литературы. Тема --- патоморфология рака молочной железы, в первую очередь иммуногистохимия: подтипы по ER/PR/HER2/Ki-67, правила HER2 (ASCO/CAP, HER2-low), шкала Allred, индекс Ki-67 при визуальном и цифровом подсчёте, панели PD-L1 (22C3, SP142), дольковый рак и E-cadherin, а также сами методы окраски. Две статьи шире молочной железы и взяты из-за типа изображения: протокол ИГХ для патолога и обзор multiplex IHC/IF, где светлопольная ИГХ сравнивается с иммунофлуоресценцией.
+
+Восемнадцать документов --- полнотекстовые статьи Europe PMC с открытой лицензией (CC0, CC BY, CC BY-NC, CC BY-NC-ND). Это рецензируемые журнальные статьи: источник доверенный для научных фактов, но отдельная статья может устареть, и лицензия открывает текст, а не подтверждает клиническую норму.
+
+Три документа --- учебные пособия. «Доброкачественные заболевания молочных желез» (БелМАПО, Минск, 2014) выпущено академией последипломного образования. «Патоморфология опухолевых процессов» (Макаров и др., Амурская ГМА, Благовещенск, 2021) и «Заболевания молочной железы» (Калицова и др., СОГМА, Владикавказ, 2020) --- пособия кафедр. Все три изданы государственными медицинскими учебными учреждениями, поэтому тексту можно доверять как учебному, но это не клиническая рекомендация и не замена свежего руководства.
+
+Один документ --- Gradishar и др., Breast Cancer, Version 4.2026, журнал JNCCN. Это действующая клиническая рекомендация NCCN по раку молочной железы: среди источников корпуса она самая прямая опора для лечебных решений.
+
+Тексты взяты потому, что патоморфология молочной железы близка моему R\&D проекту. Эксперименты здесь считал с прицелом на то, чтобы потом перенести нарезку и поиск в ту систему. Полный список PMCID и лицензий лежит в ноутбуке.
+Кстати, проект про RAG я делал и защищал перед менторами Яндекса и Сбера на проектной школе ИИ360: \url{https://github.com/Vishovan/Medical-RAG-Assistant/tree/server}.
+
+Поиск: модель \texttt{intfloat/multilingual-e5-small} (префиксы \texttt{passage:} и \texttt{query:}), векторная база Chroma, cosine. Токен в нарезке --- BPE модели GPT-2, не слово по пробелам. Chunk --- 200 таких токенов, overlap --- 40 токенов (20\%). Кусок хранится как срез исходного текста: границы токенов только отмеряют длину, символы не переписываются.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  box/.style={draw, rounded corners=2pt, align=center, inner sep=4pt, text width=3.15cm},
+  arr/.style={-{Stealth[length=2mm]}, thick}
+]
+\node[box] (src) {22 документа\\PMC, пособия, JNCCN};
+\node[box, right=0.45cm of src] (clean) {очистка\\колонтитулы, страницы,\\список литературы};
+\node[box, right=0.45cm of clean] (cut) {нарезка\\BPE 200\\overlap 40\\semantic};
+\node[box, below=0.55cm of cut] (emb) {e5-small\\passage / query};
+\node[box, left=0.45cm of emb] (idx) {Chroma, cosine\\и BM25};
+\node[box, left=0.45cm of idx] (fuse) {top-30\\RRF, \(k=60\)\\только hybrid};
+\node[box, below=0.55cm of idx] (hit) {recall@\(k\)\\gold-фраза целиком\\в chunk};
+\draw[arr] (src) -- (clean);
+\draw[arr] (clean) -- (cut);
+\draw[arr] (cut) -- (emb);
+\draw[arr] (emb) -- (idx);
+\draw[arr] (idx) -- (fuse);
+\draw[arr] (fuse) -- (hit);
+\end{tikzpicture}
+\caption{Собранный контур. Метрики считаются по найденному chunk, без генерации ответа.}
+\end{figure}
+
+В зачётных гипотезах генерации нет. Вопрос кодируется той же \texttt{e5-small}, что и chunks, и сравнивается с индексом. Gold-фраза --- это не вопрос и не текст, который надо продолжить. Это кусок исходной статьи, где ответ уже записан. Попадание считается, только если эта фраза лежит в chunk целиком. Отдельно в ноутбуке я прогнал два вопроса через локальную \texttt{t-tech/T-pro-it-2.1} в Ollama: один и тот же короткий промпт без контекста и с top-3 chunks. Это не входит в таблицы recall. Промпт один, без подбора формулировок: ответить по приложенным фрагментам и не дописывать факты, которых там нет.
+
+\section{Метрика}
+
+Recall@\(k\) --- доля вопросов, для которых хотя бы один chunk с полной gold-фразой попал в top-\(k\). Если фразы нет ни в одном chunk, вопрос считается промахом: ответ нельзя достать, как ни ранжируй. Основное \(k = 5\), дополнительно смотрел \(k = 1, 3, 10\).
+
+Для гипотезы~1 gold-фраза у всех 10 вопросов пересекает разрез fixed-size без overlap: проверено, что без overlap таких chunks~0, а с overlap --- ровно~1. Вопросы писались после нарезки, а не до неё.
+
+\section{Гипотеза 1. Overlap}
+
+\begin{table}[ht]
+\centering
+\caption{Overlap и стоимость хранения.}
+\begin{tabular}{lrrrrrr}
+\toprule
+система & @1 & @3 & @5 & @10 & chunks & символов \\
+\midrule
+fixed, без overlap & 0.0 & 0.0 & 0.0 & 0.0 & 4884 & 1\,558\,073 \\
+fixed, overlap 20\% & 0.1 & 0.4 & 0.6 & 0.8 & 6102 & 1\,945\,725 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Память здесь --- длина текста в индексе, не оперативная память и не размер векторов. У каждого chunk берётся число символов и всё складывается. Без overlap это 4884 chunk и 1\,558\,073 символа, с overlap --- 6102 chunk и 1\,945\,725 символов. Разница: 1218 chunks и 387\,652 символа, \(387\,652 / 1\,558\,073 \approx 0{,}25\). Лишний текст появляется потому, что шаг нарезки 160 токенов, а не 200: последние 40 токенов одного chunk повторяются в начале следующего. В среднем такой chunk --- 44.5 слова, а не 200: GPT-2 на кириллице почти байтовый, а русские пособия дают большую часть токенов корпуса. Recall@5 при этом вырастает с 0 до 0.6.
+
+Ноль без overlap --- не промах поиска. Все 10 gold-фраз написаны так, чтобы пересекать разрез: левый chunk кончается внутри фразы, правый начинается внутри неё. Метрика требует, чтобы фраза лежала в одном chunk целиком. Такого chunk нет, список релевантных пуст, и top-\(k\) пуст при любом cosine. Например, в PMC4608798 BPE режет слово \texttt{in-situ}: слева кончается на «fluorescent in-», справа начинается с «situ hybridisation (FISH), using the modified 2013 ASCO/CAP». Целиком фраза есть только в chunk с overlap.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.78\linewidth]{h1_recall.png}
+\caption{Гипотеза 1: recall@\(k\) для fixed-size с overlap и без.}
+\end{figure}
+
+\textbf{Где overlap помог.} Та же статья PMC4608798. Без overlap ни левый, ни правый chunk не содержат «in-situ» целиком вместе с FISH и годом рекомендации. С overlap chunk есть, dense ставит его на 4-е место. Ещё короче сработал обзор четырёх систем PD-L1: фраза «methodologies of the 4 PD-L1 immunohistochemistry assay systems» разрезана между \texttt{the} и \texttt{4}, и с overlap этот chunk оказывается на 1-м месте.
+
+\textbf{Где overlap не помог.} Фраза про разброс Ki-67: «Ki-67-LI suffers from high inter- and intra-observer variability». Разрез между \texttt{and} и \texttt{intra}. Overlap текст сохраняет, но dense ставит chunk на 17-е место: в корпусе много других мест про Ki-67 и согласие наблюдателей. Подсчёт VA/DIA стоит на 22-м месте: текст есть, в top-5 его нет. Статистика 2012 года и испытание DB-06 стоят на 6-м и 7-м: к \(k = 10\) добираются 8 из 10.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.86\linewidth]{h1_ranks.png}
+\caption{Место gold-chunk в индексе с overlap. Пунктир --- граница top-5 и top-10.}
+\end{figure}
+
+Отдельная проверка на всех разрезах корпуса. Окно в 20 токенов вокруг разреза overlap сохраняет всегда (доля 1.0 против 0.09 без overlap), окно в 40 токенов --- тоже 1.0 против 0.014. Если факт начинается за 50--80 токенов до разреза и продолжается после него, overlap сохраняет около 0.75 таких окон: сетка с шагом 160 токенов покрывает не каждый разрез. Если факт начинается за 100 токенов до разреза, сохраняется 0.50. Overlap чинит короткий разрез, а не длинный кусок по обе стороны границы.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.92\linewidth]{h1_coverage.png}
+\caption{Доля окон вокруг BPE-разреза, которые целиком лежат в одном chunk. Слева окно симметричное, справа факт начинается за 50--100 токенов до разреза.}
+\end{figure}
+
+\section{Гипотеза 2. Semantic chunking}
+
+Предложения сравнивались по косинусному расстоянию соседних эмбеддингов. Порог --- 25-й перцентиль similarity внутри документа. Получилось 2324 chunks, в среднем 91 слово, против 44.5 у fixed-size на BPE.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.92\linewidth]{chunk_profile.png}
+\caption{Число chunks и средняя длина. Overlap добавляет 1218 chunks, средняя длина в словах при этом та же.}
+\end{figure}
+
+На тех же 10 вопросах recall@5 у semantic равен 0.7, у overlap --- 0.6. Recall@1 выше (0.4 против 0.1), recall@10 совпадает (0.8). Все 10 gold-фраз попали в semantic-chunk целиком: смысловой разрез их не разрубил. Метрика сравнивает ранжирование, а не то, спасён ли текст.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.86\linewidth]{h2_recall.png}
+\caption{Гипотеза 2: semantic chunking на тех же 10 вопросах.}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.78\linewidth]{h2_hits.png}
+\caption{Попадание в top-5 по каждому вопросу. Закрашенный круг --- gold-фраза есть в top-5.}
+\end{figure}
+
+На PMC12905746 порог вышел 0.824: ниже него 74 пары из 294, и между этими предложениями алгоритм ставит границу.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.88\linewidth]{h2_similarity.png}
+\caption{Cosine соседних предложений в PMC12905746. Пунктир --- 25-й перцентиль внутри документа.}
+\end{figure}
+
+Выигрыш semantic виден в форме chunks, и не каждый разрез удачный. В PMC2876119 алгоритм отрывает «radiotherapy or chemotherapy» от продолжения «These adjuvant therapies are designed to kill\ldots». Это одна мысль, порог по перцентилю её разрезал. Следующий разрез уже по делу: fixed-size склеивает клинический инструмент Adjuvant!Online и фразу «Perou et al.\ identified four breast cancer subtypes\ldots», а semantic ставит границу между ними. Рядом отделено определение luminal A по генной экспрессии от перечисления IHC-подтипов.
+
+На recall@5 semantic здесь чуть выше overlap. Оба метода фразу уже содержат, разница в длине куска: BPE-chunk в среднем 44.5 слова, semantic --- 91. Из-за этого DB-06, статистика 2012 года и подсчёт VA/DIA попадают в top-5 у semantic и не попадают у overlap. Обратные случаи тоже есть: FISH с рекомендацией 2013 года и серия из 4046 случаев есть в top-5 у overlap и нет у semantic. Статьи внутри раздела однородные, порог режет часто, но более длинный semantic-chunk на этих вопросах всё же ранжируется чуть лучше короткого BPE-куска.
+
+\section{Гипотеза 3. Hybrid search}
+
+Индекс один и тот же: fixed-size с overlap. Меняется только поиск. Dense --- cosine в Chroma. BM25 --- \texttt{rank\_bm25} по словам, дефис и плюс сохраняются, чтобы не развалить \texttt{HER2-low}, \texttt{Ki-67}, \texttt{3 + 0}. Слияние --- reciprocal rank fusion с \(k = 60\), из top-30 каждого списка.
+
+\begin{table}[ht]
+\centering
+\caption{Три метода поиска на трудных и обычных вопросах.}
+\begin{tabular}{lcccc}
+\toprule
+метод & трудные @5 & обычные @5 & трудные @1 & обычные @1 \\
+\midrule
+dense & 0.8 & 0.4 & 0.4 & 0.0 \\
+BM25 & 0.8 & 0.0 & 0.8 & 0.0 \\
+hybrid & 0.8 & 0.2 & 0.6 & 0.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.88\linewidth]{h3_recall.png}
+\caption{Гипотеза 3: recall при \(k = 5\) и \(k = 1\). На трудных запросах разница видна на первой позиции, не на top-5.}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.86\linewidth]{h3_ranks.png}
+\caption{Место ответа у трёх методов. Полоса слева --- top-5. Точки нет, если метода нет в top-30. Список hybrid длиннее 30, поэтому повторная оценка стоит на 34-м месте.}
+\end{figure}
+
+На \(k = 5\) гипотеза не подтверждается: у dense, BM25 и hybrid на трудных запросах один и тот же recall 0.8. Промах общий --- клон \texttt{SP142}. Dense ставит его на 8-е место, BM25 на 27-е, hybrid на 14-е: слабый список BM25 стягивает ответ ниже, и к \(k = 10\) dense уже берёт все 5 трудных вопросов, а hybrid нет.
+
+\textbf{Где BM25 обошёл dense.} Это видно на \(k = 1\), не на \(k = 5\). Баллы Allred «3 + 0, 4 + 0, and 5 + 0»: dense ставит chunk на 3-е место, BM25 на 1-е, hybrid тоже на 1-е. Клон \texttt{4B5} у dense на 4-м, у BM25 на 1-м, у hybrid на 2-м. Редкая строка поднимает BM25, и RRF этот подъём сохраняет. На трудных запросах recall@1 поэтому 0.8 у BM25, 0.6 у hybrid и 0.4 у dense.
+
+\textbf{Где дополнительная сложность не окупилась.} Вопрос «чуть больше года» отвечает фраза «median survival time after metastasis is only 13.3 months». Dense ставит chunk на 3-е место, у BM25 его нет в top-30. Hybrid опускает его на 10-е: документы, которые есть в обоих списках, обгоняют ответ, найденный только dense. На обычных вопросах recall@5 у hybrid 0.2 против 0.4 у dense. Обратный случай --- свободная программа для подсчёта окраски: dense на 4-м, BM25 на 6-м, hybrid ставит chunk на 1-е. Fusion помогает, когда ответ есть в обоих списках, и мешает, когда BM25 его не видит.
+
+Обычные вопросы специально написаны перефразом без редких терминов. На них вторая система поиска при \(k = 5\) не добавляет своего ответа и один dense-хит прячет.
+
+\section{Гипотеза 4. BPE и WordPiece}
+
+Вариант~C. Chunks и вопросы те же, что в гипотезе~3. Меняется только строка перед embedding: round-trip через токенизатор и обратно. BPE --- GPT-2, WordPiece --- \texttt{bert-base-cased}. Модель embeddings одна и та же, иначе эффект токенизатора смешается с другими весами. Релевантность считается по исходному тексту, идентификаторы chunks не меняются.
+
+\begin{table}[ht]
+\centering
+\caption{Нормализация текста токенизатором перед одним и тем же embedding.}
+\begin{tabular}{lcccc}
+\toprule
+система & @1 & @3 & @5 & @10 \\
+\midrule
+исходный текст & 0.2 & 0.4 & 0.6 & 0.7 \\
+BPE round-trip & 0.2 & 0.4 & 0.6 & 0.7 \\
+WordPiece round-trip & 0.1 & 0.3 & 0.5 & 0.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.78\linewidth]{h4_recall.png}
+\caption{Гипотеза 4: recall@\(k\) после round-trip BPE и WordPiece.}
+\end{figure}
+
+BPE не изменил ни одного chunk (доля 0, средний cosine с исходным вектором 1.0): decode GPT-2 на этом тексте обратим, и recall совпадает по всем \(k\). WordPiece изменил 76.7\% chunks, средний cosine остался 0.996. Recall@5 при этом падает с 0.6 до 0.5, recall@1 --- с 0.2 до 0.1, recall@10 остаётся 0.7.
+
+Сами слова режутся по-разному. \texttt{HER2-low} у BPE --- \texttt{HER 2 - low}, у WordPiece --- \texttt{H \#\#ER \#\#2 - low}. \texttt{Ki-67} WordPiece почти не дробит, BPE дробит на буквы. \texttt{SP142} WordPiece режет как \texttt{SP \#\#14 \#\#2}. На поиск это почти не переносится: embedding-модель всё равно токенизирует строку своим словарём. Предварительный round-trip BPE recall не меняет. WordPiece меняет recall@5 на одну десятую, потому что decode портит часть символов, а не потому что у него другой словарь.
+
+\section{Общий вывод}
+
+На этом корпусе overlap нужен для короткого факта на границе BPE-разреза, в том числе внутри слова вроде \texttt{in-situ}: recall@5 с 0 до 0.6 ценой примерно четверти лишнего текста. Не работает ожидание, что overlap спасёт окно длиннее 40 токенов по обе стороны разреза и что сохранённый chunk сам поднимется в top-5.
+
+Semantic chunking даёт более понятные границы между клиническим абзацем и молекулярной классификацией. На этих 10 вопросах recall@5 чуть выше overlap (0.7 против 0.6): semantic-chunk длиннее коротенького BPE-куска в 44.5 слова. Выигрыш небольшой и не на каждом вопросе.
+
+Hybrid search на \(k = 5\) трудные запросы не обгоняет: у всех трёх методов 0.8. BM25 полезен на первой позиции, когда в вопросе редкая строка, как балл Allred или клон \texttt{4B5}. RRF этот выигрыш сохраняет, но если BM25 ответ не видит, он может столкнуть удачный dense-хит с 3-го места на 10-е. Вторая система поиска окупается не на любом запросе.
+
+Round-trip через тот же BPE, которым нарезан корпус, recall не меняет. WordPiece перед той же embedding-моделью снижает recall@5 с 0.6 до 0.5. Для retrieval важен токенизатор самой модели; предварительный decode влияет только там, где он портит строку.
+
+\end{document}

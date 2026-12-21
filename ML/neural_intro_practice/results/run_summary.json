@@ -1,0 +1,14 @@
+{
+  "selected": "mlp_identity",
+  "relu_best_epoch": 150,
+  "identity_best_epoch": 58,
+  "seed": 42,
+  "train_n": 240,
+  "validation_n": 80,
+  "test_n": 80,
+  "python": "3.11.17",
+  "torch": "2.14.1",
+  "numpy": "2.4.6",
+  "pandas": "3.0.6",
+  "sklearn": "1.9.1"
+}

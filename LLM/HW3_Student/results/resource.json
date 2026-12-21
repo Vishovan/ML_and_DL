@@ -1,0 +1,349 @@
+{
+  "task": "resource",
+  "stage": "full",
+  "solver": "4.16.0.0",
+  "library": "/opt/homebrew/lib/libz3.dylib",
+  "precondition": {
+    "status": "sat",
+    "seconds": 0.001312,
+    "inputs": {
+      "capacity": 0,
+      "used": 0,
+      "request": 0
+    }
+  },
+  "initial_tests": {
+    "count": 9,
+    "buggy_passed": 8,
+    "buggy_failed": 1,
+    "cases": [
+      {
+        "inputs": [
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          true,
+          0
+        ],
+        "buggy_output": [
+          true,
+          0
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          true,
+          0
+        ],
+        "repaired_output": [
+          true,
+          0
+        ],
+        "repaired_symbolic_output": [
+          true,
+          0
+        ],
+        "repaired_passed": true
+      },
+      {
+        "inputs": [
+          5,
+          5,
+          0
+        ],
+        "expected": [
+          true,
+          5
+        ],
+        "buggy_output": [
+          true,
+          5
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          true,
+          5
+        ],
+        "repaired_output": [
+          true,
+          5
+        ],
+        "repaired_symbolic_output": [
+          true,
+          5
+        ],
+        "repaired_passed": true
+      },
+      {
+        "inputs": [
+          100000,
+          2,
+          2
+        ],
+        "expected": [
+          true,
+          4
+        ],
+        "buggy_output": [
+          true,
+          4
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          true,
+          4
+        ],
+        "repaired_output": [
+          true,
+          4
+        ],
+        "repaired_symbolic_output": [
+          true,
+          4
+        ],
+        "repaired_passed": true
+      },
+      {
+        "inputs": [
+          10,
+          0,
+          4
+        ],
+        "expected": [
+          true,
+          4
+        ],
+        "buggy_output": [
+          true,
+          4
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          true,
+          4
+        ],
+        "repaired_output": [
+          true,
+          4
+        ],
+        "repaired_symbolic_output": [
+          true,
+          4
+        ],
+        "repaired_passed": true
+      },
+      {
+        "inputs": [
+          10,
+          2,
+          8
+        ],
+        "expected": [
+          true,
+          10
+        ],
+        "buggy_output": [
+          true,
+          10
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          true,
+          10
+        ],
+        "repaired_output": [
+          true,
+          10
+        ],
+        "repaired_symbolic_output": [
+          true,
+          10
+        ],
+        "repaired_passed": true
+      },
+      {
+        "inputs": [
+          7,
+          0,
+          7
+        ],
+        "expected": [
+          true,
+          7
+        ],
+        "buggy_output": [
+          true,
+          7
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          true,
+          7
+        ],
+        "repaired_output": [
+          true,
+          7
+        ],
+        "repaired_symbolic_output": [
+          true,
+          7
+        ],
+        "repaired_passed": true
+      },
+      {
+        "inputs": [
+          0,
+          0,
+          2
+        ],
+        "expected": [
+          false,
+          0
+        ],
+        "buggy_output": [
+          false,
+          0
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          false,
+          0
+        ],
+        "repaired_output": [
+          false,
+          0
+        ],
+        "repaired_symbolic_output": [
+          false,
+          0
+        ],
+        "repaired_passed": true
+      },
+      {
+        "inputs": [
+          3,
+          2,
+          10
+        ],
+        "expected": [
+          false,
+          2
+        ],
+        "buggy_output": [
+          false,
+          2
+        ],
+        "buggy_passed": true,
+        "buggy_symbolic_output": [
+          false,
+          2
+        ],
+        "repaired_output": [
+          false,
+          2
+        ],
+        "repaired_symbolic_output": [
+          false,
+          2
+        ],
+        "repaired_passed": true
+      },
+      {
+        "inputs": [
+          10,
+          6,
+          5
+        ],
+        "expected": [
+          false,
+          6
+        ],
+        "buggy_output": [
+          true,
+          11
+        ],
+        "buggy_passed": false,
+        "buggy_symbolic_output": [
+          true,
+          11
+        ],
+        "repaired_output": [
+          false,
+          6
+        ],
+        "repaired_symbolic_output": [
+          false,
+          6
+        ],
+        "repaired_passed": true
+      }
+    ],
+    "encoding_case_checks": 18,
+    "repaired_passed": 9
+  },
+  "precondition_sha256": "fb7af6db5deb5ff8eadf44e8df611c065dbbbf7d027afe51b26d188022eeacd9",
+  "specification_sha256": "c860745644d47fd8605bbea778da80c89621dd09b1a71b47ade803d965b317a8",
+  "buggy": {
+    "status": "sat",
+    "seconds": 0.001294,
+    "inputs": {
+      "capacity": 1,
+      "used": 1,
+      "request": 1
+    },
+    "executable_output": [
+      true,
+      2
+    ],
+    "symbolic_output": [
+      true,
+      2
+    ],
+    "counterexample_reproduced": true,
+    "postcondition_holds": false
+  },
+  "equivalence": {},
+  "repaired": {
+    "status": "unsat",
+    "seconds": 0.001073
+  },
+  "changed_domain": {
+    "status": "sat",
+    "seconds": 0.001017,
+    "inputs": {
+      "capacity": 0,
+      "used": 0,
+      "request": 0
+    }
+  },
+  "changed_domain_difference": {
+    "status": "sat",
+    "seconds": 0.001013,
+    "inputs": {
+      "capacity": 0,
+      "used": 0,
+      "request": -1
+    }
+  },
+  "sensitivity": {
+    "status": "sat",
+    "seconds": 0.001054,
+    "inputs": {
+      "capacity": 0,
+      "used": 0,
+      "request": -1
+    },
+    "executable_output": [
+      true,
+      -1
+    ],
+    "symbolic_output": [
+      true,
+      -1
+    ],
+    "counterexample_reproduced": true,
+    "postcondition_holds": false
+  },
+  "scope": "No counterexample under the SAME encoded pre/postconditions. Encoding accuracy and requirements adequacy are separate obligations; finite tests are not a proof."
+}

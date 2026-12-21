@@ -1,0 +1,1952 @@
+[
+  {
+    "family_id": "test_0000",
+    "noise_seed": 1983313942,
+    "geometry": [
+      30,
+      32,
+      28,
+      3,
+      1,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0001",
+    "noise_seed": 295140899,
+    "geometry": [
+      31,
+      29,
+      28,
+      3,
+      0,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0002",
+    "noise_seed": 1608375760,
+    "geometry": [
+      29,
+      31,
+      26,
+      3,
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0003",
+    "noise_seed": 768678280,
+    "geometry": [
+      34,
+      29,
+      30,
+      2,
+      0,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0004",
+    "noise_seed": 87759666,
+    "geometry": [
+      31,
+      30,
+      26,
+      3,
+      1,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0005",
+    "noise_seed": 360317624,
+    "geometry": [
+      31,
+      30,
+      32,
+      3,
+      1,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0006",
+    "noise_seed": 1589935944,
+    "geometry": [
+      31,
+      30,
+      32,
+      2,
+      3,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0007",
+    "noise_seed": 1532192478,
+    "geometry": [
+      30,
+      30,
+      32,
+      2,
+      3,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0008",
+    "noise_seed": 193987694,
+    "geometry": [
+      34,
+      31,
+      30,
+      2,
+      0,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0009",
+    "noise_seed": 468815366,
+    "geometry": [
+      31,
+      30,
+      30,
+      3,
+      1,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0010",
+    "noise_seed": 2111251041,
+    "geometry": [
+      30,
+      29,
+      30,
+      2,
+      0,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0011",
+    "noise_seed": 951330764,
+    "geometry": [
+      33,
+      32,
+      28,
+      3,
+      2,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0012",
+    "noise_seed": 39780195,
+    "geometry": [
+      33,
+      29,
+      26,
+      2,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0013",
+    "noise_seed": 2079184109,
+    "geometry": [
+      32,
+      34,
+      30,
+      2,
+      0,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0014",
+    "noise_seed": 1230483836,
+    "geometry": [
+      29,
+      34,
+      26,
+      3,
+      2,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0015",
+    "noise_seed": 469916845,
+    "geometry": [
+      34,
+      33,
+      32,
+      2,
+      1,
+      4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0016",
+    "noise_seed": 1902502242,
+    "geometry": [
+      34,
+      34,
+      28,
+      3,
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0017",
+    "noise_seed": 1006439928,
+    "geometry": [
+      29,
+      34,
+      30,
+      2,
+      3,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0018",
+    "noise_seed": 1105450444,
+    "geometry": [
+      34,
+      30,
+      30,
+      3,
+      3,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0019",
+    "noise_seed": 1488856098,
+    "geometry": [
+      34,
+      31,
+      30,
+      3,
+      3,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0020",
+    "noise_seed": 1139375785,
+    "geometry": [
+      32,
+      33,
+      28,
+      2,
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0021",
+    "noise_seed": 964589490,
+    "geometry": [
+      31,
+      32,
+      26,
+      3,
+      0,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0022",
+    "noise_seed": 1938990379,
+    "geometry": [
+      30,
+      34,
+      30,
+      3,
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0023",
+    "noise_seed": 1140695643,
+    "geometry": [
+      32,
+      32,
+      26,
+      2,
+      2,
+      -3,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0024",
+    "noise_seed": 161755809,
+    "geometry": [
+      30,
+      31,
+      30,
+      2,
+      2,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0025",
+    "noise_seed": 2021238042,
+    "geometry": [
+      29,
+      29,
+      30,
+      2,
+      0,
+      3,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0026",
+    "noise_seed": 1236524844,
+    "geometry": [
+      33,
+      34,
+      28,
+      3,
+      3,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0027",
+    "noise_seed": 1920146051,
+    "geometry": [
+      31,
+      34,
+      30,
+      3,
+      2,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0028",
+    "noise_seed": 1205725010,
+    "geometry": [
+      32,
+      34,
+      30,
+      3,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0029",
+    "noise_seed": 1054980878,
+    "geometry": [
+      31,
+      33,
+      32,
+      2,
+      2,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0030",
+    "noise_seed": 896635178,
+    "geometry": [
+      31,
+      34,
+      32,
+      2,
+      1,
+      4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0031",
+    "noise_seed": 637885201,
+    "geometry": [
+      32,
+      34,
+      30,
+      3,
+      0,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0032",
+    "noise_seed": 1762364968,
+    "geometry": [
+      33,
+      30,
+      28,
+      3,
+      2,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0033",
+    "noise_seed": 1752391928,
+    "geometry": [
+      29,
+      30,
+      32,
+      2,
+      1,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0034",
+    "noise_seed": 783936214,
+    "geometry": [
+      31,
+      32,
+      30,
+      3,
+      3,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0035",
+    "noise_seed": 1631017001,
+    "geometry": [
+      33,
+      29,
+      28,
+      3,
+      2,
+      4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0036",
+    "noise_seed": 630697301,
+    "geometry": [
+      31,
+      31,
+      32,
+      3,
+      3,
+      4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0037",
+    "noise_seed": 636029109,
+    "geometry": [
+      30,
+      34,
+      28,
+      2,
+      3,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0038",
+    "noise_seed": 234275732,
+    "geometry": [
+      34,
+      33,
+      32,
+      2,
+      0,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0039",
+    "noise_seed": 1480158334,
+    "geometry": [
+      31,
+      29,
+      26,
+      2,
+      1,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0040",
+    "noise_seed": 1431684290,
+    "geometry": [
+      33,
+      29,
+      30,
+      3,
+      2,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0041",
+    "noise_seed": 526762271,
+    "geometry": [
+      30,
+      33,
+      28,
+      3,
+      1,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0042",
+    "noise_seed": 1142595311,
+    "geometry": [
+      31,
+      31,
+      26,
+      3,
+      1,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0043",
+    "noise_seed": 234912155,
+    "geometry": [
+      31,
+      31,
+      32,
+      3,
+      2,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0044",
+    "noise_seed": 110677628,
+    "geometry": [
+      34,
+      29,
+      26,
+      2,
+      3,
+      -2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0045",
+    "noise_seed": 380691353,
+    "geometry": [
+      31,
+      33,
+      26,
+      3,
+      1,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0046",
+    "noise_seed": 1278110320,
+    "geometry": [
+      33,
+      31,
+      30,
+      2,
+      2,
+      2,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0047",
+    "noise_seed": 860221519,
+    "geometry": [
+      29,
+      30,
+      30,
+      2,
+      0,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0048",
+    "noise_seed": 907840825,
+    "geometry": [
+      31,
+      34,
+      32,
+      2,
+      1,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0049",
+    "noise_seed": 1165018632,
+    "geometry": [
+      29,
+      33,
+      28,
+      3,
+      3,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0050",
+    "noise_seed": 1918205050,
+    "geometry": [
+      32,
+      30,
+      32,
+      2,
+      1,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0051",
+    "noise_seed": 825404214,
+    "geometry": [
+      32,
+      30,
+      32,
+      3,
+      0,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0052",
+    "noise_seed": 1077192477,
+    "geometry": [
+      29,
+      32,
+      32,
+      3,
+      0,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0053",
+    "noise_seed": 1167918978,
+    "geometry": [
+      34,
+      31,
+      26,
+      2,
+      2,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0054",
+    "noise_seed": 1755956252,
+    "geometry": [
+      30,
+      31,
+      32,
+      2,
+      2,
+      -3,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0055",
+    "noise_seed": 1462772913,
+    "geometry": [
+      32,
+      33,
+      28,
+      2,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0056",
+    "noise_seed": 1807580570,
+    "geometry": [
+      29,
+      33,
+      26,
+      2,
+      3,
+      0,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0057",
+    "noise_seed": 1330038854,
+    "geometry": [
+      34,
+      30,
+      32,
+      3,
+      3,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0058",
+    "noise_seed": 141335022,
+    "geometry": [
+      31,
+      29,
+      28,
+      2,
+      2,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0059",
+    "noise_seed": 1230567984,
+    "geometry": [
+      32,
+      29,
+      30,
+      3,
+      2,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0060",
+    "noise_seed": 485029962,
+    "geometry": [
+      33,
+      29,
+      26,
+      2,
+      3,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0061",
+    "noise_seed": 1722944796,
+    "geometry": [
+      31,
+      31,
+      26,
+      2,
+      3,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0062",
+    "noise_seed": 1687219469,
+    "geometry": [
+      31,
+      29,
+      30,
+      2,
+      2,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0063",
+    "noise_seed": 2117993453,
+    "geometry": [
+      30,
+      32,
+      28,
+      3,
+      3,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0064",
+    "noise_seed": 902046839,
+    "geometry": [
+      31,
+      31,
+      32,
+      3,
+      2,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0065",
+    "noise_seed": 1128255406,
+    "geometry": [
+      31,
+      29,
+      26,
+      3,
+      0,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0066",
+    "noise_seed": 50931134,
+    "geometry": [
+      32,
+      29,
+      26,
+      3,
+      1,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0067",
+    "noise_seed": 663799953,
+    "geometry": [
+      29,
+      32,
+      32,
+      2,
+      1,
+      3,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0068",
+    "noise_seed": 930562442,
+    "geometry": [
+      30,
+      31,
+      32,
+      2,
+      2,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0069",
+    "noise_seed": 1775651724,
+    "geometry": [
+      31,
+      29,
+      28,
+      3,
+      2,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0070",
+    "noise_seed": 1442670585,
+    "geometry": [
+      31,
+      34,
+      26,
+      2,
+      2,
+      3,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0071",
+    "noise_seed": 1294532525,
+    "geometry": [
+      33,
+      31,
+      26,
+      3,
+      3,
+      1,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0072",
+    "noise_seed": 849859716,
+    "geometry": [
+      34,
+      29,
+      32,
+      2,
+      0,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0073",
+    "noise_seed": 2004820817,
+    "geometry": [
+      29,
+      30,
+      26,
+      2,
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0074",
+    "noise_seed": 375838052,
+    "geometry": [
+      32,
+      30,
+      26,
+      2,
+      3,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0075",
+    "noise_seed": 753653634,
+    "geometry": [
+      32,
+      32,
+      26,
+      3,
+      1,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0076",
+    "noise_seed": 349332220,
+    "geometry": [
+      29,
+      31,
+      32,
+      3,
+      0,
+      3,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0077",
+    "noise_seed": 1463533254,
+    "geometry": [
+      30,
+      33,
+      32,
+      3,
+      0,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0078",
+    "noise_seed": 461630230,
+    "geometry": [
+      29,
+      33,
+      26,
+      2,
+      2,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0079",
+    "noise_seed": 166702940,
+    "geometry": [
+      32,
+      31,
+      26,
+      3,
+      3,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0080",
+    "noise_seed": 1144914928,
+    "geometry": [
+      34,
+      30,
+      28,
+      2,
+      0,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0081",
+    "noise_seed": 1062644458,
+    "geometry": [
+      31,
+      31,
+      28,
+      2,
+      0,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0082",
+    "noise_seed": 80044338,
+    "geometry": [
+      32,
+      30,
+      28,
+      3,
+      2,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0083",
+    "noise_seed": 458865935,
+    "geometry": [
+      29,
+      31,
+      32,
+      3,
+      2,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0084",
+    "noise_seed": 1843178394,
+    "geometry": [
+      34,
+      30,
+      30,
+      3,
+      2,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0085",
+    "noise_seed": 469097726,
+    "geometry": [
+      34,
+      32,
+      28,
+      2,
+      3,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0086",
+    "noise_seed": 1789249371,
+    "geometry": [
+      33,
+      30,
+      30,
+      3,
+      1,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0087",
+    "noise_seed": 645884741,
+    "geometry": [
+      34,
+      29,
+      30,
+      2,
+      0,
+      5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0088",
+    "noise_seed": 260307438,
+    "geometry": [
+      33,
+      33,
+      32,
+      3,
+      2,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0089",
+    "noise_seed": 1582648532,
+    "geometry": [
+      29,
+      34,
+      28,
+      2,
+      1,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0090",
+    "noise_seed": 1219574450,
+    "geometry": [
+      30,
+      33,
+      30,
+      3,
+      1,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0091",
+    "noise_seed": 802143070,
+    "geometry": [
+      32,
+      34,
+      32,
+      2,
+      1,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0092",
+    "noise_seed": 1379498729,
+    "geometry": [
+      29,
+      32,
+      32,
+      2,
+      2,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0093",
+    "noise_seed": 1674001887,
+    "geometry": [
+      31,
+      29,
+      32,
+      3,
+      3,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0094",
+    "noise_seed": 200346654,
+    "geometry": [
+      30,
+      32,
+      32,
+      3,
+      1,
+      1,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0095",
+    "noise_seed": 1134355065,
+    "geometry": [
+      30,
+      31,
+      26,
+      3,
+      3,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0096",
+    "noise_seed": 1504104015,
+    "geometry": [
+      29,
+      33,
+      30,
+      2,
+      3,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0097",
+    "noise_seed": 91968345,
+    "geometry": [
+      32,
+      29,
+      26,
+      3,
+      3,
+      4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0098",
+    "noise_seed": 414967035,
+    "geometry": [
+      29,
+      31,
+      32,
+      3,
+      0,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0099",
+    "noise_seed": 540425018,
+    "geometry": [
+      33,
+      31,
+      30,
+      3,
+      2,
+      0,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0100",
+    "noise_seed": 743372877,
+    "geometry": [
+      29,
+      31,
+      32,
+      2,
+      2,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0101",
+    "noise_seed": 958773762,
+    "geometry": [
+      29,
+      34,
+      28,
+      3,
+      0,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0102",
+    "noise_seed": 1929257257,
+    "geometry": [
+      29,
+      31,
+      26,
+      3,
+      3,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0103",
+    "noise_seed": 401481417,
+    "geometry": [
+      33,
+      30,
+      30,
+      2,
+      3,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0104",
+    "noise_seed": 186780235,
+    "geometry": [
+      33,
+      31,
+      28,
+      2,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0105",
+    "noise_seed": 620344274,
+    "geometry": [
+      32,
+      30,
+      26,
+      2,
+      2,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0106",
+    "noise_seed": 1492910105,
+    "geometry": [
+      34,
+      34,
+      32,
+      2,
+      1,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0107",
+    "noise_seed": 719459081,
+    "geometry": [
+      32,
+      32,
+      26,
+      3,
+      2,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0108",
+    "noise_seed": 1751074723,
+    "geometry": [
+      32,
+      32,
+      26,
+      3,
+      2,
+      -1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0109",
+    "noise_seed": 437532842,
+    "geometry": [
+      34,
+      33,
+      30,
+      3,
+      1,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0110",
+    "noise_seed": 615943772,
+    "geometry": [
+      31,
+      31,
+      26,
+      2,
+      3,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0111",
+    "noise_seed": 1642559885,
+    "geometry": [
+      32,
+      32,
+      32,
+      3,
+      3,
+      -4,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0112",
+    "noise_seed": 1042277574,
+    "geometry": [
+      30,
+      30,
+      26,
+      2,
+      3,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0113",
+    "noise_seed": 1154579949,
+    "geometry": [
+      29,
+      31,
+      32,
+      3,
+      3,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0114",
+    "noise_seed": 1280397328,
+    "geometry": [
+      33,
+      33,
+      32,
+      3,
+      1,
+      4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0115",
+    "noise_seed": 1182738672,
+    "geometry": [
+      29,
+      29,
+      28,
+      3,
+      2,
+      5,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0116",
+    "noise_seed": 1334795636,
+    "geometry": [
+      33,
+      32,
+      26,
+      3,
+      0,
+      -1,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0117",
+    "noise_seed": 212332097,
+    "geometry": [
+      33,
+      32,
+      26,
+      3,
+      3,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0118",
+    "noise_seed": 872512489,
+    "geometry": [
+      29,
+      32,
+      26,
+      3,
+      1,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0119",
+    "noise_seed": 2069607389,
+    "geometry": [
+      29,
+      30,
+      30,
+      2,
+      2,
+      -1,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0120",
+    "noise_seed": 1311602617,
+    "geometry": [
+      30,
+      34,
+      32,
+      2,
+      3,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0121",
+    "noise_seed": 623079486,
+    "geometry": [
+      30,
+      31,
+      28,
+      3,
+      2,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0122",
+    "noise_seed": 1774171597,
+    "geometry": [
+      34,
+      32,
+      32,
+      3,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0123",
+    "noise_seed": 484858027,
+    "geometry": [
+      34,
+      30,
+      28,
+      3,
+      0,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0124",
+    "noise_seed": 1554336533,
+    "geometry": [
+      31,
+      29,
+      26,
+      3,
+      0,
+      4,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0125",
+    "noise_seed": 1834306516,
+    "geometry": [
+      29,
+      31,
+      30,
+      3,
+      1,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0126",
+    "noise_seed": 766851961,
+    "geometry": [
+      31,
+      31,
+      32,
+      2,
+      0,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0127",
+    "noise_seed": 1795597739,
+    "geometry": [
+      29,
+      30,
+      26,
+      3,
+      3,
+      1,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0128",
+    "noise_seed": 1504342284,
+    "geometry": [
+      30,
+      30,
+      32,
+      2,
+      3,
+      -4,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0129",
+    "noise_seed": 1624569024,
+    "geometry": [
+      33,
+      30,
+      32,
+      3,
+      3,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0130",
+    "noise_seed": 2091380456,
+    "geometry": [
+      29,
+      33,
+      30,
+      2,
+      1,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0131",
+    "noise_seed": 1940784137,
+    "geometry": [
+      32,
+      34,
+      26,
+      2,
+      1,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0132",
+    "noise_seed": 1233748701,
+    "geometry": [
+      30,
+      31,
+      28,
+      2,
+      3,
+      1,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0133",
+    "noise_seed": 1666132886,
+    "geometry": [
+      29,
+      32,
+      32,
+      3,
+      2,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0134",
+    "noise_seed": 164999906,
+    "geometry": [
+      29,
+      32,
+      32,
+      2,
+      3,
+      -5,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0135",
+    "noise_seed": 1225433452,
+    "geometry": [
+      31,
+      29,
+      28,
+      2,
+      1,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0136",
+    "noise_seed": 97998057,
+    "geometry": [
+      32,
+      30,
+      26,
+      2,
+      2,
+      -5,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0137",
+    "noise_seed": 1304804635,
+    "geometry": [
+      34,
+      34,
+      28,
+      2,
+      2,
+      2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0138",
+    "noise_seed": 2060815658,
+    "geometry": [
+      34,
+      33,
+      28,
+      3,
+      2,
+      -3,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0139",
+    "noise_seed": 1993081418,
+    "geometry": [
+      31,
+      34,
+      28,
+      2,
+      2,
+      2,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0140",
+    "noise_seed": 397499299,
+    "geometry": [
+      31,
+      30,
+      26,
+      2,
+      3,
+      3,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0141",
+    "noise_seed": 447932943,
+    "geometry": [
+      30,
+      31,
+      30,
+      3,
+      0,
+      -2,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0142",
+    "noise_seed": 1967098040,
+    "geometry": [
+      30,
+      33,
+      26,
+      2,
+      1,
+      0,
+      6
+    ]
+  },
+  {
+    "family_id": "test_0143",
+    "noise_seed": 1462072692,
+    "geometry": [
+      32,
+      29,
+      30,
+      2,
+      0,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0144",
+    "noise_seed": 274385649,
+    "geometry": [
+      29,
+      32,
+      32,
+      2,
+      3,
+      -4,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0145",
+    "noise_seed": 158745534,
+    "geometry": [
+      30,
+      29,
+      30,
+      2,
+      0,
+      4,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0146",
+    "noise_seed": 502555280,
+    "geometry": [
+      31,
+      31,
+      28,
+      2,
+      0,
+      -2,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0147",
+    "noise_seed": 380068297,
+    "geometry": [
+      29,
+      29,
+      32,
+      2,
+      0,
+      -5,
+      8
+    ]
+  },
+  {
+    "family_id": "test_0148",
+    "noise_seed": 535801119,
+    "geometry": [
+      30,
+      31,
+      28,
+      3,
+      0,
+      3,
+      10
+    ]
+  },
+  {
+    "family_id": "test_0149",
+    "noise_seed": 41835580,
+    "geometry": [
+      33,
+      31,
+      32,
+      2,
+      3,
+      -2,
+      6
+    ]
+  }
+]

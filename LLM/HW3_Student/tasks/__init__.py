@@ -1,0 +1,1 @@
+"""Complete resource and exactly one of split, authorization, equivalence."""

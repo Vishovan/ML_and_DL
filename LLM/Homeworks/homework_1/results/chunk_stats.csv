@@ -1,0 +1,4 @@
+system,n_chunks,mean_words
+"fixed, без overlap",4884,44.5
+"fixed, overlap 20%",6102,44.5
+semantic,2324,91.3

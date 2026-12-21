@@ -1,0 +1,16 @@
+(declare-fun upper () Int)
+(declare-fun lower () Int)
+(declare-fun x () Int)
+(assert (let ((a!1 (ite (< (- x lower) 0)
+                lower
+                (ite (> (- x lower) (- upper lower))
+                     (+ lower (- upper lower))
+                     (+ lower (- x lower))))))
+(let ((a!2 (and (=> (< x lower) (= a!1 lower))
+                (=> (> x upper) (= a!1 upper))
+                (=> (and (>= x lower) (<= x upper)) (= a!1 x))
+                (>= a!1 lower)
+                (<= a!1 upper))))
+  (and (<= lower upper) (not a!2)))))
+
+(check-sat)

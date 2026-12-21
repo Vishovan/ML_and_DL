@@ -1,0 +1,6 @@
+{
+  "bpe_changed_fraction": 0.0,
+  "wordpiece_changed_fraction": 0.767,
+  "mean_cosine_bpe_vs_original": 1.0,
+  "mean_cosine_wordpiece_vs_original": 0.9963
+}
